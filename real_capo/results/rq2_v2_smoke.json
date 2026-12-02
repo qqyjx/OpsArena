@@ -1,0 +1,144 @@
+{
+  "phase": "RQ2_v2_rootcause_IG",
+  "adapter": "real_capo/checkpoints/p2_full_v6/adapter_ep500",
+  "num_episodes": 3,
+  "num_records": 8,
+  "pearson_pooled": 0.39308480081369285,
+  "spearman_pooled": 0.880952380952381,
+  "pearson_DIAGNOSE": 0.604462882079069,
+  "spearman_DIAGNOSE": 0.7999999999999999,
+  "n_diagnose": 4,
+  "eta2_deltaIG_on_tstar": 0.4285714285714287,
+  "records_sample": [
+    {
+      "ep": 0,
+      "t_star": 8,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.12,
+      "delta_ig": 0.0,
+      "ig_taken": 0.0,
+      "ig_all": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_candidates": 5,
+      "n_revealed_before": 1
+    },
+    {
+      "ep": 0,
+      "t_star": 13,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.19499999999999998,
+      "delta_ig": 0.0,
+      "ig_taken": 0.0,
+      "ig_all": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_candidates": 5,
+      "n_revealed_before": 1
+    },
+    {
+      "ep": 0,
+      "t_star": 16,
+      "action_type": "NOOP",
+      "advantage": -0.24,
+      "delta_ig": 0.0,
+      "ig_taken": 0.0,
+      "ig_all": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_candidates": 5,
+      "n_revealed_before": 1
+    },
+    {
+      "ep": 1,
+      "t_star": 0,
+      "action_type": "NOOP",
+      "advantage": 0.014999999999999902,
+      "delta_ig": 0.0,
+      "ig_taken": 0.0,
+      "ig_all": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_candidates": 5,
+      "n_revealed_before": 0
+    },
+    {
+      "ep": 1,
+      "t_star": 2,
+      "action_type": "DIAGNOSE",
+      "advantage": 0.4033333333333333,
+      "delta_ig": 0.0,
+      "ig_taken": 0.0,
+      "ig_all": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_candidates": 5,
+      "n_revealed_before": 1
+    },
+    {
+      "ep": 1,
+      "t_star": 5,
+      "action_type": "RESTART",
+      "advantage": 0.3883333333333333,
+      "delta_ig": 0.0,
+      "ig_taken": 0.0,
+      "ig_all": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_candidates": 5,
+      "n_revealed_before": 1
+    },
+    {
+      "ep": 2,
+      "t_star": 0,
+      "action_type": "DIAGNOSE",
+      "advantage": 0.43333333333333346,
+      "delta_ig": 0.100771201034554,
+      "ig_taken": 0.13436160137940534,
+      "ig_all": [
+        0.13436160137940534,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_candidates": 5,
+      "n_revealed_before": 0
+    },
+    {
+      "ep": 2,
+      "t_star": 1,
+      "action_type": "RESTART",
+      "advantage": 0.42833333333333357,
+      "delta_ig": 0.0,
+      "ig_taken": 0.0,
+      "ig_all": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_candidates": 5,
+      "n_revealed_before": 1
+    }
+  ],
+  "status": "ACTUAL",
+  "smoke": true
+}

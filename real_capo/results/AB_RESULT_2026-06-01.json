@@ -1,0 +1,20 @@
+{
+ "_generated": "2026-06-01",
+ "method": "CAPO-A+B (igshape: CF-credit-fix + IG-shaping)",
+ "CAPO_AB_3seed": {
+  "rr_all_mean": 0.217,
+  "rr_all_std": 0.033,
+  "per_seed": {
+   "42": 0.17,
+   "123": 0.24,
+   "7": 0.24
+  }
+ },
+ "comparison": {
+  "CAPO_AB": 0.217,
+  "CAPO_old": 0.198,
+  "GRPO": 0.24,
+  "noCF": 0.29
+ },
+ "verdict": "A+B improved CAPO 19.8->21.7 but did NOT reach SOTA; noCF(29) & GRPO(24) still ahead; counterfactual contribution still underperforms its own ablation"
+}

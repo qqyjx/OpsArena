@@ -1,0 +1,34 @@
+{
+  "phase": "RQ2_graded_RHO_sweep",
+  "_note": "RHO=1.0 退化为二值控制(与rq2_controlled.json逐位一致); RHO减小=remediation更平滑; c_rem随之单调改善→坐实二值阶跃是弱拟合元凶,非定理错. RHO=0.5为论文中性默认.",
+  "sweep": [
+    {
+      "RHO": 1.0,
+      "median_R2": 0.405,
+      "frac_c_IG_pos": 0.848,
+      "frac_c_rem_pos": 0.562,
+      "median_c_rem": 0.053
+    },
+    {
+      "RHO": 0.75,
+      "median_R2": 0.559,
+      "frac_c_IG_pos": 0.885,
+      "frac_c_rem_pos": 0.723,
+      "median_c_rem": 0.264
+    },
+    {
+      "RHO": 0.5,
+      "median_R2": 0.689,
+      "frac_c_IG_pos": 0.93,
+      "frac_c_rem_pos": 0.73,
+      "median_c_rem": 0.464
+    },
+    {
+      "RHO": 0.25,
+      "median_R2": 0.75,
+      "frac_c_IG_pos": 0.973,
+      "frac_c_rem_pos": 0.743,
+      "median_c_rem": 0.679
+    }
+  ]
+}

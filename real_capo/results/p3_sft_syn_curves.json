@@ -1,0 +1,270 @@
+{
+  "baseline": "sft_syn",
+  "smoke": false,
+  "curves": [
+    {
+      "episode": 4,
+      "baseline": "sft_syn",
+      "avg_loss": 131.06730769230768,
+      "batch_size_effective": 39,
+      "elapsed_s": 1110.9596695899963,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 8,
+      "baseline": "sft_syn",
+      "avg_loss": 146.17391304347825,
+      "batch_size_effective": 23,
+      "elapsed_s": 1582.2015798091888,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 12,
+      "baseline": "sft_syn",
+      "avg_loss": 160.6377551020408,
+      "batch_size_effective": 49,
+      "elapsed_s": 3167.8195567131042,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 16,
+      "baseline": "sft_syn",
+      "avg_loss": 164.26209677419354,
+      "batch_size_effective": 31,
+      "elapsed_s": 3952.2549617290497,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 20,
+      "baseline": "sft_syn",
+      "avg_loss": 135.89583333333334,
+      "batch_size_effective": 48,
+      "elapsed_s": 5382.353155374527,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 24,
+      "baseline": "sft_syn",
+      "avg_loss": 197.10416666666666,
+      "batch_size_effective": 48,
+      "elapsed_s": 7110.991811513901,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 28,
+      "baseline": "sft_syn",
+      "avg_loss": 160.88492063492063,
+      "batch_size_effective": 63,
+      "elapsed_s": 9239.758849143982,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 32,
+      "baseline": "sft_syn",
+      "avg_loss": 165.74375,
+      "batch_size_effective": 80,
+      "elapsed_s": 12375.70374584198,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 36,
+      "baseline": "sft_syn",
+      "avg_loss": 154.73125,
+      "batch_size_effective": 80,
+      "elapsed_s": 15366.99461555481,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 40,
+      "baseline": "sft_syn",
+      "avg_loss": 140.23125,
+      "batch_size_effective": 80,
+      "elapsed_s": 18502.90804719925,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 44,
+      "baseline": "sft_syn",
+      "avg_loss": 114.459375,
+      "batch_size_effective": 80,
+      "elapsed_s": 21598.46089196205,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 48,
+      "baseline": "sft_syn",
+      "avg_loss": 130.3125,
+      "batch_size_effective": 80,
+      "elapsed_s": 24662.436278820038,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 52,
+      "baseline": "sft_syn",
+      "avg_loss": 190.6,
+      "batch_size_effective": 80,
+      "elapsed_s": 27807.100286006927,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 56,
+      "baseline": "sft_syn",
+      "avg_loss": 155.31875,
+      "batch_size_effective": 80,
+      "elapsed_s": 30957.581221818924,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 60,
+      "baseline": "sft_syn",
+      "avg_loss": 111.190625,
+      "batch_size_effective": 80,
+      "elapsed_s": 33964.528598070145,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 64,
+      "baseline": "sft_syn",
+      "avg_loss": 114.7561475409836,
+      "batch_size_effective": 61,
+      "elapsed_s": 36348.326763153076,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 68,
+      "baseline": "sft_syn",
+      "avg_loss": 174.6375,
+      "batch_size_effective": 80,
+      "elapsed_s": 39500.879801273346,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 72,
+      "baseline": "sft_syn",
+      "avg_loss": 134.01639344262296,
+      "batch_size_effective": 61,
+      "elapsed_s": 41844.08572220802,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 76,
+      "baseline": "sft_syn",
+      "avg_loss": 173.63125,
+      "batch_size_effective": 80,
+      "elapsed_s": 44948.20093488693,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 80,
+      "baseline": "sft_syn",
+      "avg_loss": 196.79375,
+      "batch_size_effective": 80,
+      "elapsed_s": 47972.0792889595,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 84,
+      "baseline": "sft_syn",
+      "avg_loss": 158.36875,
+      "batch_size_effective": 80,
+      "elapsed_s": 51111.91611814499,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 88,
+      "baseline": "sft_syn",
+      "avg_loss": 169.9,
+      "batch_size_effective": 80,
+      "elapsed_s": 54206.28842306137,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 92,
+      "baseline": "sft_syn",
+      "avg_loss": 157.875,
+      "batch_size_effective": 80,
+      "elapsed_s": 57348.420238256454,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 96,
+      "baseline": "sft_syn",
+      "avg_loss": 183.1375,
+      "batch_size_effective": 80,
+      "elapsed_s": 60487.96405792236,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 100,
+      "baseline": "sft_syn",
+      "avg_loss": 208.7,
+      "batch_size_effective": 80,
+      "elapsed_s": 63614.47736096382,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 104,
+      "baseline": "sft_syn",
+      "avg_loss": 223.0375,
+      "batch_size_effective": 80,
+      "elapsed_s": 66578.58070254326,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 108,
+      "baseline": "sft_syn",
+      "avg_loss": 239.2625,
+      "batch_size_effective": 80,
+      "elapsed_s": 69678.64221405983,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 112,
+      "baseline": "sft_syn",
+      "avg_loss": 220.8125,
+      "batch_size_effective": 80,
+      "elapsed_s": 72631.82412624359,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 116,
+      "baseline": "sft_syn",
+      "avg_loss": 213.3875,
+      "batch_size_effective": 80,
+      "elapsed_s": 75768.3892378807,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 120,
+      "baseline": "sft_syn",
+      "avg_loss": 225.71875,
+      "batch_size_effective": 80,
+      "elapsed_s": 78835.0166823864,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 124,
+      "baseline": "sft_syn",
+      "avg_loss": 262.0375,
+      "batch_size_effective": 80,
+      "elapsed_s": 81947.24776101112,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 128,
+      "baseline": "sft_syn",
+      "avg_loss": 245.35,
+      "batch_size_effective": 80,
+      "elapsed_s": 84907.46519398689,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 132,
+      "baseline": "sft_syn",
+      "avg_loss": 252.35,
+      "batch_size_effective": 80,
+      "elapsed_s": 88060.2393155098,
+      "status": "ACTUAL"
+    }
+  ]
+}

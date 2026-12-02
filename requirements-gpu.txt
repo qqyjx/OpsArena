@@ -1,0 +1,7 @@
+# Training and LLM evaluation (one GPU with at least 40 GB; the reported runs used 80 GB).
+# Versions of the reported runs (Python 3.11). Install the CUDA build of torch that matches your driver.
+-r requirements.txt
+torch==2.4.1
+transformers==5.5.4
+peft==0.19.1
+numpy==1.26.4

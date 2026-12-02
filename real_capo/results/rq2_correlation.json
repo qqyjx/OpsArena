@@ -1,0 +1,1064 @@
+{
+  "phase": "RQ2",
+  "adapter": "real_capo/checkpoints/p2_full/adapter_latest",
+  "num_episodes": 50,
+  "num_records": 150,
+  "pearson_pooled": 0.6455611120400339,
+  "pearson_per_type": {
+    "DIAGNOSE": 0.6650280566642525,
+    "ISOLATE": 0.36517965430120647
+  },
+  "records_sample": [
+    {
+      "ep": 0,
+      "t_star": 2,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.03,
+      "delta_ig": 0.2846898154638353
+    },
+    {
+      "ep": 0,
+      "t_star": 7,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.105,
+      "delta_ig": 0.24106448187991147
+    },
+    {
+      "ep": 0,
+      "t_star": 10,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.15,
+      "delta_ig": 0.04918414011955156
+    },
+    {
+      "ep": 1,
+      "t_star": 9,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.135,
+      "delta_ig": -0.0663145070355137
+    },
+    {
+      "ep": 1,
+      "t_star": 13,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.19499999999999998,
+      "delta_ig": 0.24412998368302086
+    },
+    {
+      "ep": 1,
+      "t_star": 14,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.21,
+      "delta_ig": 0.07869596094665643
+    },
+    {
+      "ep": 2,
+      "t_star": 0,
+      "action_type": "DIAGNOSE",
+      "advantage": 0.0,
+      "delta_ig": 0.07169976748787565
+    },
+    {
+      "ep": 2,
+      "t_star": 12,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.18000000000000002,
+      "delta_ig": 0.01528059577452625
+    },
+    {
+      "ep": 2,
+      "t_star": 14,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.21,
+      "delta_ig": 0.004557351155028775
+    },
+    {
+      "ep": 3,
+      "t_star": 7,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.105,
+      "delta_ig": 0.034469054518040054
+    },
+    {
+      "ep": 3,
+      "t_star": 15,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.22499999999999998,
+      "delta_ig": 4.40134778917356e-05
+    },
+    {
+      "ep": 3,
+      "t_star": 18,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.27,
+      "delta_ig": 6.541830989137409e-06
+    },
+    {
+      "ep": 4,
+      "t_star": 11,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.165,
+      "delta_ig": 0.027465459952786583
+    },
+    {
+      "ep": 4,
+      "t_star": 12,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.18000000000000002,
+      "delta_ig": 0.0151696793418171
+    },
+    {
+      "ep": 4,
+      "t_star": 19,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.285,
+      "delta_ig": 0.0002114133566945152
+    },
+    {
+      "ep": 5,
+      "t_star": 5,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.075,
+      "delta_ig": 0.49376967963338336
+    },
+    {
+      "ep": 5,
+      "t_star": 13,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.19499999999999998,
+      "delta_ig": 0.008364210292771275
+    },
+    {
+      "ep": 5,
+      "t_star": 16,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.24,
+      "delta_ig": 0.0013410867795334534
+    },
+    {
+      "ep": 6,
+      "t_star": 5,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.075,
+      "delta_ig": 0.4751013391105825
+    },
+    {
+      "ep": 6,
+      "t_star": 7,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.105,
+      "delta_ig": 0.24106448187991147
+    },
+    {
+      "ep": 6,
+      "t_star": 18,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.27,
+      "delta_ig": 0.0003914132194991914
+    },
+    {
+      "ep": 7,
+      "t_star": 1,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.015,
+      "delta_ig": 0.14392526412653694
+    },
+    {
+      "ep": 7,
+      "t_star": 12,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.18000000000000002,
+      "delta_ig": 0.01528059577452625
+    },
+    {
+      "ep": 7,
+      "t_star": 14,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.21,
+      "delta_ig": 0.004557351155028775
+    },
+    {
+      "ep": 8,
+      "t_star": 8,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.12,
+      "delta_ig": 0.1511758296692943
+    },
+    {
+      "ep": 8,
+      "t_star": 13,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.19499999999999998,
+      "delta_ig": 0.008364210292771275
+    },
+    {
+      "ep": 8,
+      "t_star": 16,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.24,
+      "delta_ig": 0.0013410867795334534
+    },
+    {
+      "ep": 9,
+      "t_star": 8,
+      "action_type": "ISOLATE",
+      "advantage": -0.12,
+      "delta_ig": 0.14801073337923834
+    },
+    {
+      "ep": 9,
+      "t_star": 9,
+      "action_type": "ISOLATE",
+      "advantage": -0.135,
+      "delta_ig": 0.0865570232863603
+    },
+    {
+      "ep": 9,
+      "t_star": 10,
+      "action_type": "ISOLATE",
+      "advantage": -0.15,
+      "delta_ig": 0.04918417772775639
+    },
+    {
+      "ep": 10,
+      "t_star": 0,
+      "action_type": "DIAGNOSE",
+      "advantage": 0.0,
+      "delta_ig": 0.07169976748787565
+    },
+    {
+      "ep": 10,
+      "t_star": 8,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.12,
+      "delta_ig": 0.1511758296692943
+    },
+    {
+      "ep": 10,
+      "t_star": 19,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.285,
+      "delta_ig": 0.00021164616199751681
+    },
+    {
+      "ep": 11,
+      "t_star": 7,
+      "action_type": "ISOLATE",
+      "advantage": -0.105,
+      "delta_ig": 0.24107372706771013
+    },
+    {
+      "ep": 11,
+      "t_star": 8,
+      "action_type": "ISOLATE",
+      "advantage": -0.12,
+      "delta_ig": 0.14801073337923834
+    },
+    {
+      "ep": 11,
+      "t_star": 9,
+      "action_type": "ISOLATE",
+      "advantage": -0.135,
+      "delta_ig": 0.0865570232863603
+    },
+    {
+      "ep": 12,
+      "t_star": 3,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.045000000000000005,
+      "delta_ig": 0.44083308736460713
+    },
+    {
+      "ep": 12,
+      "t_star": 5,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.075,
+      "delta_ig": 0.4769701979808718
+    },
+    {
+      "ep": 12,
+      "t_star": 7,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.105,
+      "delta_ig": 0.24125691269410598
+    },
+    {
+      "ep": 13,
+      "t_star": 0,
+      "action_type": "DIAGNOSE",
+      "advantage": 0.0,
+      "delta_ig": 0.07169976748787565
+    },
+    {
+      "ep": 13,
+      "t_star": 7,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.105,
+      "delta_ig": 0.2476549799725286
+    },
+    {
+      "ep": 13,
+      "t_star": 13,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.19499999999999998,
+      "delta_ig": 0.008364210292771275
+    },
+    {
+      "ep": 14,
+      "t_star": 6,
+      "action_type": "ISOLATE",
+      "advantage": -0.09000000000000001,
+      "delta_ig": 0.37387761278730913
+    },
+    {
+      "ep": 14,
+      "t_star": 7,
+      "action_type": "ISOLATE",
+      "advantage": -0.105,
+      "delta_ig": 0.2476549799725286
+    },
+    {
+      "ep": 14,
+      "t_star": 8,
+      "action_type": "ISOLATE",
+      "advantage": -0.12,
+      "delta_ig": 0.1511758296692943
+    },
+    {
+      "ep": 15,
+      "t_star": 7,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.105,
+      "delta_ig": 0.2476549799725286
+    },
+    {
+      "ep": 15,
+      "t_star": 9,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.135,
+      "delta_ig": 0.08798231522642125
+    },
+    {
+      "ep": 15,
+      "t_star": 15,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.22499999999999998,
+      "delta_ig": 0.0024750835140465127
+    },
+    {
+      "ep": 16,
+      "t_star": 0,
+      "action_type": "DIAGNOSE",
+      "advantage": 0.0,
+      "delta_ig": 0.07169976748787565
+    },
+    {
+      "ep": 16,
+      "t_star": 2,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.03,
+      "delta_ig": 0.28215108380473275
+    },
+    {
+      "ep": 16,
+      "t_star": 9,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.135,
+      "delta_ig": 0.08798231522642125
+    },
+    {
+      "ep": 17,
+      "t_star": 1,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.015,
+      "delta_ig": 0.14392526412653694
+    },
+    {
+      "ep": 17,
+      "t_star": 12,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.18000000000000002,
+      "delta_ig": 0.01528059577452625
+    },
+    {
+      "ep": 17,
+      "t_star": 18,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.27,
+      "delta_ig": 0.00039197841818689594
+    },
+    {
+      "ep": 18,
+      "t_star": 5,
+      "action_type": "ISOLATE",
+      "advantage": -0.075,
+      "delta_ig": 0.4753462866304742
+    },
+    {
+      "ep": 18,
+      "t_star": 6,
+      "action_type": "ISOLATE",
+      "advantage": -0.09000000000000001,
+      "delta_ig": 0.36170717628219673
+    },
+    {
+      "ep": 18,
+      "t_star": 7,
+      "action_type": "ISOLATE",
+      "advantage": -0.105,
+      "delta_ig": 0.24107372706771013
+    },
+    {
+      "ep": 19,
+      "t_star": 3,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.045000000000000005,
+      "delta_ig": 0.4355347630663353
+    },
+    {
+      "ep": 19,
+      "t_star": 7,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.105,
+      "delta_ig": 0.24107372706771013
+    },
+    {
+      "ep": 19,
+      "t_star": 10,
+      "action_type": "ISOLATE",
+      "advantage": -0.15,
+      "delta_ig": 0.04918417772775639
+    },
+    {
+      "ep": 20,
+      "t_star": 8,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.12,
+      "delta_ig": 0.1511758296692943
+    },
+    {
+      "ep": 20,
+      "t_star": 9,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.135,
+      "delta_ig": 0.08798231522642125
+    },
+    {
+      "ep": 20,
+      "t_star": 19,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.285,
+      "delta_ig": 0.00021164616199751681
+    },
+    {
+      "ep": 21,
+      "t_star": 2,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.03,
+      "delta_ig": 0.28215108380473275
+    },
+    {
+      "ep": 21,
+      "t_star": 13,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.19499999999999998,
+      "delta_ig": 0.008364210292771275
+    },
+    {
+      "ep": 21,
+      "t_star": 14,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.21,
+      "delta_ig": 0.004557351155028775
+    },
+    {
+      "ep": 22,
+      "t_star": 3,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.045000000000000005,
+      "delta_ig": 0.44677372601921905
+    },
+    {
+      "ep": 22,
+      "t_star": 6,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.09000000000000001,
+      "delta_ig": 0.37387761278730913
+    },
+    {
+      "ep": 22,
+      "t_star": 16,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.24,
+      "delta_ig": 0.0013410867795334534
+    },
+    {
+      "ep": 23,
+      "t_star": 9,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.135,
+      "delta_ig": 0.08655677855362685
+    },
+    {
+      "ep": 23,
+      "t_star": 12,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.18000000000000002,
+      "delta_ig": 0.0151696793418171
+    },
+    {
+      "ep": 23,
+      "t_star": 19,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.285,
+      "delta_ig": 0.0002114133566945152
+    },
+    {
+      "ep": 24,
+      "t_star": 2,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.03,
+      "delta_ig": 0.28215108380473275
+    },
+    {
+      "ep": 24,
+      "t_star": 15,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.22499999999999998,
+      "delta_ig": 0.0024750835140465127
+    },
+    {
+      "ep": 24,
+      "t_star": 18,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.27,
+      "delta_ig": 0.00039197841818689594
+    },
+    {
+      "ep": 25,
+      "t_star": 10,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.15,
+      "delta_ig": 0.04918417772775639
+    },
+    {
+      "ep": 25,
+      "t_star": 14,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.21,
+      "delta_ig": 0.004538051530783752
+    },
+    {
+      "ep": 25,
+      "t_star": 19,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.285,
+      "delta_ig": 0.00021141335669533064
+    },
+    {
+      "ep": 26,
+      "t_star": 6,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.09000000000000001,
+      "delta_ig": 0.37387761278730913
+    },
+    {
+      "ep": 26,
+      "t_star": 8,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.12,
+      "delta_ig": 0.1511758296692943
+    },
+    {
+      "ep": 26,
+      "t_star": 10,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.15,
+      "delta_ig": 0.04980320077736395
+    },
+    {
+      "ep": 27,
+      "t_star": 0,
+      "action_type": "DIAGNOSE",
+      "advantage": 0.0,
+      "delta_ig": 0.07169976748787565
+    },
+    {
+      "ep": 27,
+      "t_star": 2,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.03,
+      "delta_ig": 0.28215108380473275
+    },
+    {
+      "ep": 27,
+      "t_star": 13,
+      "action_type": "ISOLATE",
+      "advantage": -0.19499999999999998,
+      "delta_ig": 0.008364210292771275
+    },
+    {
+      "ep": 28,
+      "t_star": 5,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.075,
+      "delta_ig": 0.49376967963338336
+    },
+    {
+      "ep": 28,
+      "t_star": 12,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.18000000000000002,
+      "delta_ig": 0.01528059577452625
+    },
+    {
+      "ep": 28,
+      "t_star": 17,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.255,
+      "delta_ig": 0.0007254467486168353
+    },
+    {
+      "ep": 29,
+      "t_star": 5,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.075,
+      "delta_ig": 0.49376967963338336
+    },
+    {
+      "ep": 29,
+      "t_star": 18,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.27,
+      "delta_ig": 0.00039197841818689594
+    },
+    {
+      "ep": 29,
+      "t_star": 19,
+      "action_type": "ISOLATE",
+      "advantage": -0.285,
+      "delta_ig": 0.00021164616199751681
+    },
+    {
+      "ep": 30,
+      "t_star": 6,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.09000000000000001,
+      "delta_ig": 0.37387761278730913
+    },
+    {
+      "ep": 30,
+      "t_star": 11,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.165,
+      "delta_ig": 0.027728989214221886
+    },
+    {
+      "ep": 30,
+      "t_star": 17,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.255,
+      "delta_ig": 0.0007254467486168353
+    },
+    {
+      "ep": 31,
+      "t_star": 11,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.165,
+      "delta_ig": 0.027728989214221886
+    },
+    {
+      "ep": 31,
+      "t_star": 14,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.21,
+      "delta_ig": 0.004557351155028775
+    },
+    {
+      "ep": 31,
+      "t_star": 15,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.22499999999999998,
+      "delta_ig": 0.0024750835140465127
+    },
+    {
+      "ep": 32,
+      "t_star": 0,
+      "action_type": "ISOLATE",
+      "advantage": 0.0,
+      "delta_ig": 0.09282899598112948
+    },
+    {
+      "ep": 32,
+      "t_star": 1,
+      "action_type": "ISOLATE",
+      "advantage": -0.015,
+      "delta_ig": 0.17317340784244717
+    },
+    {
+      "ep": 32,
+      "t_star": 2,
+      "action_type": "ISOLATE",
+      "advantage": -0.03,
+      "delta_ig": 0.2946444885377919
+    },
+    {
+      "ep": 33,
+      "t_star": 0,
+      "action_type": "ISOLATE",
+      "advantage": 0.0,
+      "delta_ig": 0.09282899598112948
+    },
+    {
+      "ep": 33,
+      "t_star": 1,
+      "action_type": "ISOLATE",
+      "advantage": -0.015,
+      "delta_ig": 0.17317340784244717
+    },
+    {
+      "ep": 33,
+      "t_star": 2,
+      "action_type": "ISOLATE",
+      "advantage": -0.03,
+      "delta_ig": 0.2946444885377919
+    },
+    {
+      "ep": 34,
+      "t_star": 2,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.03,
+      "delta_ig": 0.28215108380473275
+    },
+    {
+      "ep": 34,
+      "t_star": 14,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.21,
+      "delta_ig": 0.004557351155028775
+    },
+    {
+      "ep": 34,
+      "t_star": 15,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.22499999999999998,
+      "delta_ig": 0.0024750835140465127
+    },
+    {
+      "ep": 35,
+      "t_star": 5,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.075,
+      "delta_ig": 0.49376967963338336
+    },
+    {
+      "ep": 35,
+      "t_star": 9,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.135,
+      "delta_ig": 0.08798231522642125
+    },
+    {
+      "ep": 35,
+      "t_star": 16,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.24,
+      "delta_ig": 0.0013410867795334534
+    },
+    {
+      "ep": 36,
+      "t_star": 7,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.105,
+      "delta_ig": 0.2476549799725286
+    },
+    {
+      "ep": 36,
+      "t_star": 10,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.15,
+      "delta_ig": 0.04980320077736395
+    },
+    {
+      "ep": 36,
+      "t_star": 19,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.285,
+      "delta_ig": 0.00021164616199751681
+    },
+    {
+      "ep": 37,
+      "t_star": 1,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.015,
+      "delta_ig": 0.17317340784244717
+    },
+    {
+      "ep": 37,
+      "t_star": 4,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.06,
+      "delta_ig": 0.5177408535021972
+    },
+    {
+      "ep": 37,
+      "t_star": 13,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.19499999999999998,
+      "delta_ig": 0.008317891788616475
+    },
+    {
+      "ep": 38,
+      "t_star": 0,
+      "action_type": "DIAGNOSE",
+      "advantage": 0.0,
+      "delta_ig": 0.09282899598112948
+    },
+    {
+      "ep": 38,
+      "t_star": 1,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.015,
+      "delta_ig": 0.17317340784244717
+    },
+    {
+      "ep": 38,
+      "t_star": 6,
+      "action_type": "ISOLATE",
+      "advantage": -0.09000000000000001,
+      "delta_ig": 0.3622990333810323
+    },
+    {
+      "ep": 39,
+      "t_star": 2,
+      "action_type": "ISOLATE",
+      "advantage": -0.03,
+      "delta_ig": 0.2946444885377919
+    },
+    {
+      "ep": 39,
+      "t_star": 3,
+      "action_type": "ISOLATE",
+      "advantage": -0.045000000000000005,
+      "delta_ig": 0.44083308736460713
+    },
+    {
+      "ep": 39,
+      "t_star": 4,
+      "action_type": "ISOLATE",
+      "advantage": -0.06,
+      "delta_ig": 0.5177408535021972
+    },
+    {
+      "ep": 40,
+      "t_star": 0,
+      "action_type": "DIAGNOSE",
+      "advantage": 0.0,
+      "delta_ig": 0.10317850701885689
+    },
+    {
+      "ep": 40,
+      "t_star": 10,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.15,
+      "delta_ig": 0.04918417772775639
+    },
+    {
+      "ep": 40,
+      "t_star": 16,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.24,
+      "delta_ig": 0.0013377711183512277
+    },
+    {
+      "ep": 41,
+      "t_star": 0,
+      "action_type": "ISOLATE",
+      "advantage": 0.0,
+      "delta_ig": 0.09282899598112948
+    },
+    {
+      "ep": 41,
+      "t_star": 1,
+      "action_type": "ISOLATE",
+      "advantage": -0.015,
+      "delta_ig": 0.17317340784244717
+    },
+    {
+      "ep": 41,
+      "t_star": 2,
+      "action_type": "ISOLATE",
+      "advantage": -0.03,
+      "delta_ig": 0.2946444885377919
+    },
+    {
+      "ep": 42,
+      "t_star": 6,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.09000000000000001,
+      "delta_ig": 0.3616563069385337
+    },
+    {
+      "ep": 42,
+      "t_star": 14,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.21,
+      "delta_ig": 0.004538051513003123
+    },
+    {
+      "ep": 42,
+      "t_star": 15,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.22499999999999998,
+      "delta_ig": 0.002467074802295919
+    },
+    {
+      "ep": 43,
+      "t_star": 1,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.015,
+      "delta_ig": 0.17317340784244717
+    },
+    {
+      "ep": 43,
+      "t_star": 5,
+      "action_type": "ISOLATE",
+      "advantage": -0.075,
+      "delta_ig": 0.4769701979808718
+    },
+    {
+      "ep": 43,
+      "t_star": 6,
+      "action_type": "ISOLATE",
+      "advantage": -0.09000000000000001,
+      "delta_ig": 0.3622990333810323
+    },
+    {
+      "ep": 44,
+      "t_star": 6,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.09000000000000001,
+      "delta_ig": 0.3616563069385337
+    },
+    {
+      "ep": 44,
+      "t_star": 7,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.105,
+      "delta_ig": 0.24106448187991147
+    },
+    {
+      "ep": 44,
+      "t_star": 15,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.22499999999999998,
+      "delta_ig": 0.002467074802295919
+    },
+    {
+      "ep": 45,
+      "t_star": 2,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.03,
+      "delta_ig": 0.28215108380473275
+    },
+    {
+      "ep": 45,
+      "t_star": 12,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.18000000000000002,
+      "delta_ig": 0.01528059577452625
+    },
+    {
+      "ep": 45,
+      "t_star": 13,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.19499999999999998,
+      "delta_ig": 0.008364210292771275
+    },
+    {
+      "ep": 46,
+      "t_star": 2,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.03,
+      "delta_ig": 0.28215108380473275
+    },
+    {
+      "ep": 46,
+      "t_star": 8,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.12,
+      "delta_ig": 0.1511758296692943
+    },
+    {
+      "ep": 46,
+      "t_star": 15,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.22499999999999998,
+      "delta_ig": 0.0024750835140465127
+    },
+    {
+      "ep": 47,
+      "t_star": 5,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.075,
+      "delta_ig": 0.49376967963338336
+    },
+    {
+      "ep": 47,
+      "t_star": 13,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.19499999999999998,
+      "delta_ig": 0.008364210292771275
+    },
+    {
+      "ep": 47,
+      "t_star": 14,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.21,
+      "delta_ig": 0.004557351155028775
+    },
+    {
+      "ep": 48,
+      "t_star": 5,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.075,
+      "delta_ig": 0.49376967963338336
+    },
+    {
+      "ep": 48,
+      "t_star": 7,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.105,
+      "delta_ig": 0.2476549799725286
+    },
+    {
+      "ep": 48,
+      "t_star": 15,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.22499999999999998,
+      "delta_ig": 0.0024750835140465127
+    },
+    {
+      "ep": 49,
+      "t_star": 10,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.15,
+      "delta_ig": 0.04918417772775639
+    },
+    {
+      "ep": 49,
+      "t_star": 12,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.18000000000000002,
+      "delta_ig": 0.015169680184547087
+    },
+    {
+      "ep": 49,
+      "t_star": 19,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.285,
+      "delta_ig": 0.00021141335669533064
+    }
+  ],
+  "status": "ACTUAL"
+}

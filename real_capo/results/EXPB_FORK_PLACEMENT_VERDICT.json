@@ -1,0 +1,86 @@
+{
+  "exp": "EXP-B fork-placement ablation (entropy vs random)",
+  "status": "ACTUAL",
+  "date": "2026-07-24",
+  "eval": "100 held-out scenarios, strict criterion, seed 42, temperature 0.0",
+  "bootstrap": "paired over scenarios, B=10000, seed 42",
+  "cells": {
+    "ep300": {
+      "resolution": {
+        "n_paired": 100,
+        "entropy": 21.0,
+        "random": 25.0,
+        "delta_random_minus_entropy": 4.0,
+        "ci95": [
+          -7.0,
+          15.0
+        ]
+      },
+      "diagnostic_accuracy": {
+        "n_paired": 100,
+        "entropy": 33.0,
+        "random": 30.0,
+        "delta_random_minus_entropy": -3.0,
+        "ci95": [
+          -13.0,
+          7.0
+        ]
+      },
+      "entropy_headline": {
+        "rr_all": 0.21,
+        "da": 0.33,
+        "rc_f1": 0.49624060150375937,
+        "steps": 9.95
+      },
+      "random_headline": {
+        "rr_all": 0.25,
+        "da": 0.3,
+        "rc_f1": 0.4615384615384615,
+        "steps": 9.69
+      },
+      "adapters": [
+        "real_capo/checkpoints/p2_v6_igshape/adapter_ep300",
+        "real_capo/checkpoints/p2_v6_igshape_randfork/adapter_ep300"
+      ]
+    },
+    "ep500": {
+      "resolution": {
+        "n_paired": 100,
+        "entropy": 19.0,
+        "random": 27.0,
+        "delta_random_minus_entropy": 8.0,
+        "ci95": [
+          -3.0,
+          19.0
+        ]
+      },
+      "diagnostic_accuracy": {
+        "n_paired": 100,
+        "entropy": 36.0,
+        "random": 46.0,
+        "delta_random_minus_entropy": 10.0,
+        "ci95": [
+          -1.0,
+          21.0
+        ]
+      },
+      "entropy_headline": {
+        "rr_all": 0.19,
+        "da": 0.36,
+        "rc_f1": 0.5294117647058824,
+        "steps": 10.11
+      },
+      "random_headline": {
+        "rr_all": 0.27,
+        "da": 0.46,
+        "rc_f1": 0.6301369863013699,
+        "steps": 12.39
+      },
+      "adapters": [
+        "real_capo/checkpoints/p2_v6_igshape/adapter_ep500",
+        "real_capo/checkpoints/p2_v6_igshape_randfork/adapter_ep500"
+      ]
+    }
+  },
+  "verdict": "Random fork placement is not worse than entropy-guided placement at either checkpoint; the direction favours random and neither difference is significant at n=100. The entropy heuristic is therefore NOT claimed as a load-bearing component. Revision action: re-run at 300 scenarios; mechanism claim rests on the w/o-CF ablation instead."
+}

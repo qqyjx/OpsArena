@@ -1,0 +1,60 @@
+# w/o-CF ablation with CAPO's sample positions (author response, 2026-10-28), seed 7.
+# Identical to p2_full_v6_igshape.yaml (the reported CAPO arm) except:
+#   - capo.trajectory_only=true, K=0, broadcast_coef=0, ig_shaping_coef=0: no
+#     branches, no shaping. Samples only at CAPO's positions (M=3 top-entropy
+#     steps + the fix step): trajectory_sample_positions=capo_forks.
+#   - trainer.model_path points at the max copy of Llama-3.1-8B-Instruct.
+#   - trainer.seed=7; output_dir is set on the command line.
+trainer:
+  model_path: meta-llama/Llama-3.1-8B-Instruct
+  output_dir: real_capo/checkpoints/p2_v6_nocf_forkpos_s7
+  # init_from_adapter: intentionally omitted — fresh LoRA from base.
+  lora_rank: 32
+  lora_alpha: 64
+  learning_rate: 1.0e-6           # was 5.0e-7; aligned with GRPO
+  train_batch_size: 4
+  mini_batch_size: 1
+  kl_coef: 0.01
+  ent_coef: 0.005
+  adv_dead_threshold: 0.005       # skip update if |adv|_mean below this
+  total_episodes: 500
+  checkpoint_every: 25
+  seed: 7
+capo:
+  M: 3
+  K: 0
+  alpha: 1.0
+  beta: 0.3
+  lambda_collateral: 0.5
+  beta_kl: 0.01
+  normalize_advantages: true
+  eps: 1.0e-6
+  t_max_steps: 20
+  # Method B — credit assignment to the real fix action + GRPO-style broadcast.
+  include_fix_fork: true
+  broadcast_coef: 0.0
+  # Method A — IG potential-based shaping (telescoping, diagnose-gated).
+  ig_shaping_coef: 0.0
+  # w/o-CF: single on-policy trajectory, no branches; samples at CAPO's fork positions.
+  trajectory_only: true
+  trajectory_sample_positions: capo_forks
+  ig_gamma: 0.99
+rollout:
+  force_hf: true
+  max_new_tokens: 80
+  temperature: 1.0
+  enable_lora: true
+  max_lora_rank: 32
+simulator:
+  max_steps: 20
+  max_time: 20.0
+  strict_resolution: true
+  gate_time_bonus_on_diagnose: true
+  min_active_actions_for_resolved: 1
+  # The reported runs used the criterion before the correction: keep true to reproduce them.
+  # Set false (default of the simulator) for the corrected criterion (no active fault at the end).
+  legacy_clock_resolution: true
+data:
+  dataset: opsarena_full
+  num_scenarios: 847
+  seeds: [42, 123, 456]

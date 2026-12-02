@@ -1,0 +1,7 @@
+{
+  "baseline": "react",
+  "smoke": false,
+  "curves": [],
+  "completed_episodes": 88,
+  "graceful_shutdown_at": 88
+}

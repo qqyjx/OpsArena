@@ -1,0 +1,56 @@
+# P3 baseline retrain v6 — on hardened simulator (strict_resolution + reward
+# gates). Baselines MUST share the same simulator config as CAPO so the SOTA
+# comparison is fair. The diagnose-before-fix invariant is enforced inside the
+# simulator and therefore applies uniformly to every method.
+#
+# Key differences vs p3_full_v5.yaml:
+#   - simulator.{strict_resolution, gate_time_bonus_on_diagnose,
+#     min_active_actions_for_resolved} block the v5 NOOP / 1-step-fix exploit.
+#   - lower LR (1e-6 vs 3e-6) and lower kl_coef (0.01) for a softer ride on
+#     the new reward landscape.
+#   - entropy bonus stays at 0.05 (p3_driver.py already plumbs it).
+#   - total_episodes bumped to 500 to match CAPO v6 budget.
+trainer:
+  model_path: meta-llama/Llama-3.1-8B-Instruct
+  output_dir: real_capo/checkpoints
+  lora_rank: 32
+  lora_alpha: 64
+  learning_rate: 1.0e-6
+  train_batch_size: 4
+  mini_batch_size: 1
+  kl_coef: 0.01
+  total_episodes: 500
+  checkpoint_every: 25
+  seed: 42
+capo:
+  M: 3
+  K: 3
+  alpha: 1.0
+  beta: 0.3
+  lambda_collateral: 0.5
+  beta_kl: 0.01
+  normalize_advantages: true
+  eps: 1.0e-6
+  t_max_steps: 20
+rollout:
+  force_hf: true
+  max_new_tokens: 80
+  temperature: 1.0
+  cold_start_temperature: 1.5
+  cold_start_ep_threshold: 50
+  entropy_coef: 0.05
+  enable_lora: true
+  max_lora_rank: 32
+simulator:
+  max_steps: 20
+  max_time: 20.0
+  strict_resolution: true
+  gate_time_bonus_on_diagnose: true
+  min_active_actions_for_resolved: 1
+  # The reported runs used the criterion before the correction: keep true to reproduce them.
+  # Set false (default of the simulator) for the corrected criterion (no active fault at the end).
+  legacy_clock_resolution: true
+data:
+  dataset: opsarena_full
+  num_scenarios: 847
+  seeds: [42, 123, 456]

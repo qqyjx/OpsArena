@@ -1,0 +1,31 @@
+{
+  "phase": "RQ2_controlled_Theorem1_validation_SEVERITY_GRADED",
+  "model": {
+    "n_services": 5,
+    "P_HIT": 0.85,
+    "P_FP": 0.2,
+    "ALPHA": 1.0,
+    "BETA": 1.5,
+    "RHO": 0.5,
+    "cf_samples": 64,
+    "n_decision_states": 400,
+    "note": "graded severity; reduces to binary control at RHO=1.0"
+  },
+  "PER_STATE_decomposition": {
+    "median_R2": 0.6892183089383046,
+    "mean_R2": 0.6280734405241436,
+    "frac_R2_above_0.8": 0.3225,
+    "frac_R2_above_0.9": 0.145,
+    "c_IG_median": 0.6355194137599101,
+    "frac_c_IG_positive": 0.93,
+    "c_rem_median": 0.46395016299508196,
+    "frac_c_rem_positive": 0.73
+  },
+  "GLOBAL_pooled_decomposition": {
+    "R2_global": 0.42755646510094825,
+    "c_IG_global": 1.0467368204845682,
+    "c_rem_global": 0.4804906939119674
+  },
+  "verdict": "PER-STATE (RHO=0.5): median R²=0.689, c_IG>0 in 93%, c_rem>0 in 73% (median c_rem=+0.464)  |  GLOBAL pooled R²=0.428. ⚠️ remediation term still imperfect — reported honestly.",
+  "status": "ACTUAL"
+}

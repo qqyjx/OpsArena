@@ -1,0 +1,357 @@
+{
+  "phase": "P1",
+  "curves": [
+    {
+      "episode": 4,
+      "batch_adv_mean_abs": 0.7366416488596315,
+      "batch_adv_std": 0.9999985521776421,
+      "elapsed_s": 1.6066887378692627,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 8,
+      "batch_adv_mean_abs": 0.8753640342613873,
+      "batch_adv_std": 0.9999982428459774,
+      "elapsed_s": 1.7828264236450195,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 12,
+      "batch_adv_mean_abs": 0.8409808290443096,
+      "batch_adv_std": 0.9999987708003146,
+      "elapsed_s": 1.9587132930755615,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 16,
+      "batch_adv_mean_abs": 0.8245611634008263,
+      "batch_adv_std": 0.9999981893952316,
+      "elapsed_s": 2.132749080657959,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 20,
+      "batch_adv_mean_abs": 0.9091554443807998,
+      "batch_adv_std": 0.9999982332329642,
+      "elapsed_s": 2.311920404434204,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 24,
+      "batch_adv_mean_abs": 0.840378568838128,
+      "batch_adv_std": 0.9999979228329162,
+      "elapsed_s": 2.4828763008117676,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 28,
+      "batch_adv_mean_abs": 0.8583509205287083,
+      "batch_adv_std": 0.9999986232846542,
+      "elapsed_s": 2.653074026107788,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 32,
+      "batch_adv_mean_abs": 0.8786283093387961,
+      "batch_adv_std": 0.9999989177128399,
+      "elapsed_s": 2.824378252029419,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 36,
+      "batch_adv_mean_abs": 0.863832379467335,
+      "batch_adv_std": 0.9999983141527714,
+      "elapsed_s": 2.9973931312561035,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 40,
+      "batch_adv_mean_abs": 0.89654819429742,
+      "batch_adv_std": 0.9999975355042439,
+      "elapsed_s": 3.1538636684417725,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 44,
+      "batch_adv_mean_abs": 0.8767493834825016,
+      "batch_adv_std": 0.9999975243940381,
+      "elapsed_s": 3.310337781906128,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 48,
+      "batch_adv_mean_abs": 0.8084674682048035,
+      "batch_adv_std": 0.9999973705780826,
+      "elapsed_s": 3.4701828956604004,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 52,
+      "batch_adv_mean_abs": 0.89232261675176,
+      "batch_adv_std": 0.9999986186105593,
+      "elapsed_s": 3.776097059249878,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 56,
+      "batch_adv_mean_abs": 0.8466095588459681,
+      "batch_adv_std": 0.9999980079672344,
+      "elapsed_s": 3.934593915939331,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 60,
+      "batch_adv_mean_abs": 0.8379343427383066,
+      "batch_adv_std": 0.9999984363264165,
+      "elapsed_s": 4.097152233123779,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 64,
+      "batch_adv_mean_abs": 0.8062711030465224,
+      "batch_adv_std": 0.999998259296141,
+      "elapsed_s": 4.256694555282593,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 68,
+      "batch_adv_mean_abs": 0.7706305338165325,
+      "batch_adv_std": 0.999998467002012,
+      "elapsed_s": 4.412686586380005,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 72,
+      "batch_adv_mean_abs": 0.8250347812485459,
+      "batch_adv_std": 0.9999986424453642,
+      "elapsed_s": 4.571571588516235,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 76,
+      "batch_adv_mean_abs": 0.8978360933758776,
+      "batch_adv_std": 0.9999983122599271,
+      "elapsed_s": 4.735279083251953,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 80,
+      "batch_adv_mean_abs": 0.8519388677452937,
+      "batch_adv_std": 0.9999982660570715,
+      "elapsed_s": 4.897402763366699,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 84,
+      "batch_adv_mean_abs": 0.8376213867031994,
+      "batch_adv_std": 0.9999979129498363,
+      "elapsed_s": 5.05695366859436,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 88,
+      "batch_adv_mean_abs": 0.8627190623351734,
+      "batch_adv_std": 0.9999983837557433,
+      "elapsed_s": 5.2133660316467285,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 92,
+      "batch_adv_mean_abs": 0.8287104640621352,
+      "batch_adv_std": 0.9999983556282392,
+      "elapsed_s": 5.377785921096802,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 96,
+      "batch_adv_mean_abs": 0.9482420276009011,
+      "batch_adv_std": 0.9999986790220678,
+      "elapsed_s": 5.535188436508179,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 100,
+      "batch_adv_mean_abs": 0.9075657212965633,
+      "batch_adv_std": 0.999997748912962,
+      "elapsed_s": 5.689848184585571,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 104,
+      "batch_adv_mean_abs": 0.8012242433976936,
+      "batch_adv_std": 0.9999982145905136,
+      "elapsed_s": 5.9983813762664795,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 108,
+      "batch_adv_mean_abs": 0.9210765626225841,
+      "batch_adv_std": 0.9999985533653001,
+      "elapsed_s": 6.15562629699707,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 112,
+      "batch_adv_mean_abs": 0.9434724160635289,
+      "batch_adv_std": 0.9999988205628407,
+      "elapsed_s": 6.310733079910278,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 116,
+      "batch_adv_mean_abs": 0.903839881340822,
+      "batch_adv_std": 0.9999987106632999,
+      "elapsed_s": 6.46917986869812,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 120,
+      "batch_adv_mean_abs": 0.8599649492886965,
+      "batch_adv_std": 0.9999980811742843,
+      "elapsed_s": 6.635196685791016,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 124,
+      "batch_adv_mean_abs": 0.887774324493736,
+      "batch_adv_std": 0.9999980678950405,
+      "elapsed_s": 6.794873237609863,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 128,
+      "batch_adv_mean_abs": 0.8451675360140053,
+      "batch_adv_std": 0.999998469628621,
+      "elapsed_s": 6.9524359703063965,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 132,
+      "batch_adv_mean_abs": 0.9575587684197628,
+      "batch_adv_std": 0.9999980418813185,
+      "elapsed_s": 7.112922430038452,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 136,
+      "batch_adv_mean_abs": 0.8411585647645775,
+      "batch_adv_std": 0.999998646146635,
+      "elapsed_s": 7.2786970138549805,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 140,
+      "batch_adv_mean_abs": 0.787709920247242,
+      "batch_adv_std": 0.9999978022931144,
+      "elapsed_s": 7.4378533363342285,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 144,
+      "batch_adv_mean_abs": 0.902098367200364,
+      "batch_adv_std": 0.9999980999051652,
+      "elapsed_s": 7.59307336807251,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 148,
+      "batch_adv_mean_abs": 0.9117352035393766,
+      "batch_adv_std": 0.9999984680567282,
+      "elapsed_s": 7.74822473526001,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 152,
+      "batch_adv_mean_abs": 0.8944803931417293,
+      "batch_adv_std": 0.9999988041402764,
+      "elapsed_s": 8.034493446350098,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 156,
+      "batch_adv_mean_abs": 0.7605886726468815,
+      "batch_adv_std": 0.9999968340125848,
+      "elapsed_s": 8.175423860549927,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 160,
+      "batch_adv_mean_abs": 0.8973574960397961,
+      "batch_adv_std": 0.9999988025581869,
+      "elapsed_s": 8.313664197921753,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 164,
+      "batch_adv_mean_abs": 0.8455783995114076,
+      "batch_adv_std": 0.9999976186898865,
+      "elapsed_s": 8.461905717849731,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 168,
+      "batch_adv_mean_abs": 0.8579676204410136,
+      "batch_adv_std": 0.999998773658834,
+      "elapsed_s": 8.605525970458984,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 172,
+      "batch_adv_mean_abs": 0.8625123788124958,
+      "batch_adv_std": 0.9999986502040668,
+      "elapsed_s": 8.748896837234497,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 176,
+      "batch_adv_mean_abs": 0.8124759589242132,
+      "batch_adv_std": 0.9999984993180664,
+      "elapsed_s": 8.893368482589722,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 180,
+      "batch_adv_mean_abs": 0.8851017119608144,
+      "batch_adv_std": 0.9999983632544712,
+      "elapsed_s": 9.039198875427246,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 184,
+      "batch_adv_mean_abs": 0.8958969782015711,
+      "batch_adv_std": 0.9999988709553408,
+      "elapsed_s": 9.185112476348877,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 188,
+      "batch_adv_mean_abs": 0.7725298867812922,
+      "batch_adv_std": 0.9999975174094474,
+      "elapsed_s": 9.323558568954468,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 192,
+      "batch_adv_mean_abs": 0.8955457558562376,
+      "batch_adv_std": 0.9999985948562725,
+      "elapsed_s": 9.462279796600342,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 196,
+      "batch_adv_mean_abs": 0.8792163639222978,
+      "batch_adv_std": 0.9999983231435939,
+      "elapsed_s": 9.600871324539185,
+      "status": "pending_real_runs"
+    },
+    {
+      "episode": 200,
+      "batch_adv_mean_abs": 0.855671381386367,
+      "batch_adv_std": 0.9999976668525812,
+      "elapsed_s": 9.751709938049316,
+      "status": "pending_real_runs"
+    }
+  ],
+  "completed_episodes": 200,
+  "status": "pending_real_runs"
+}

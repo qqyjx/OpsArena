@@ -1,0 +1,66 @@
+{
+  "phase": "P2_smoke",
+  "generated": "2026-04-23T12:49:58-0400",
+  "all_ok": true,
+  "checks": [
+    {
+      "name": "env_loads",
+      "ok": true,
+      "duration_ms": 174.86760090105236,
+      "detail": {
+        "scenarios": 1080
+      }
+    },
+    {
+      "name": "checkpoint_roundtrip",
+      "ok": true,
+      "duration_ms": 102.63306996785104,
+      "detail": {
+        "cycles": 5,
+        "all_deterministic": true,
+        "avg_save_ms": 5.424391757696867,
+        "avg_restore_ms": 7.642656750977039,
+        "checkpoint_bytes": 483619,
+        "trajectory_len": 3
+      }
+    },
+    {
+      "name": "mock_rollout",
+      "ok": true,
+      "duration_ms": 166.99845995754004,
+      "detail": {
+        "main_steps": 15,
+        "main_checkpoints": 15,
+        "main_resolved": false,
+        "main_score": 0.0,
+        "num_forks": 2,
+        "fork_t_stars": [
+          0,
+          1
+        ],
+        "branch_counts": [
+          2,
+          2
+        ],
+        "advantages": [
+          0.0,
+          -0.02
+        ],
+        "adv_variance": 0.02
+      }
+    },
+    {
+      "name": "branch_determinism",
+      "ok": true,
+      "duration_ms": 100.32743192277849,
+      "detail": {
+        "branch_result": [
+          false,
+          8,
+          0.0
+        ],
+        "deterministic": true
+      }
+    }
+  ]
+}

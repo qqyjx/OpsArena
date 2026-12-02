@@ -1,0 +1,63 @@
+{
+  "_method": "per-scenario paired bootstrap (n=100, mean over 3 seeds, 10k resamples), GRPO真best-ckpt(s123=ep150)",
+  "unified_harness": "num-scenarios=100 strict-resolution gate-time-bonus min-active=1 temp=0",
+  "CAPO_AB": {
+    "mean": 0.25,
+    "std": 0.046,
+    "per_seed_best": {
+      "42": 0.2,
+      "123": 0.31,
+      "7": 0.24
+    }
+  },
+  "GRPO_best": {
+    "mean": 0.21,
+    "std": 0.022,
+    "per_seed_best": {
+      "42": 0.24,
+      "123": 0.2,
+      "7": 0.19
+    }
+  },
+  "noCF": {
+    "mean": 0.173,
+    "per_seed": {
+      "42": 0.28,
+      "123": 0.11,
+      "7": 0.13
+    }
+  },
+  "CAPO_old": {
+    "mean": 0.22,
+    "per_seed": {
+      "42": 0.24,
+      "123": 0.2
+    }
+  },
+  "CAPO_vs_GRPO": {
+    "diff": 0.04,
+    "CI95": [
+      -0.013,
+      0.097
+    ],
+    "P": 0.925,
+    "significant_p05": false
+  },
+  "CAPO_vs_noCF": {
+    "diff": 0.077,
+    "CI95": [
+      0.023,
+      0.13
+    ],
+    "P": 0.997,
+    "significant_p05": true
+  },
+  "weak": {
+    "agent_r1": 0.14,
+    "react": 0.14,
+    "rloo": 0.0,
+    "istar": 0.0,
+    "sft_syn": 0.0
+  },
+  "verdict": "CAPO-A+B best-mean SOTA(0.25); 显著>noCF消融(p<0.05); >GRPO +4pp但P=0.93不显著. = describable/competitive SOTA."
+}

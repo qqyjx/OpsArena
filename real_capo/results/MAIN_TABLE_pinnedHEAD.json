@@ -1,0 +1,138 @@
+{
+ "_pin_commit": "1243d85451df3201b0c84aae4cb8a470c376707c",
+ "_generated": "2026-05-29",
+ "CAPO_4seed": {
+  "rr_all": [
+   0.1975,
+   0.0164
+  ],
+  "rr_easy": [
+   0.3068,
+   0.1175
+  ],
+  "rr_medium": [
+   0.2708,
+   0.0531
+  ],
+  "rr_hard": [
+   0.0,
+   0.0
+  ],
+  "mttr": [
+   5.338,
+   0.2159
+  ],
+  "da": [
+   0.3475,
+   0.0432
+  ],
+  "rc_f1": [
+   0.5142,
+   0.0485
+  ],
+  "steps": [
+   9.705,
+   0.7281
+  ]
+ },
+ "_capo_seeds": {
+  "seed42": 0.2,
+  "seed123": 0.21,
+  "M5": 0.21,
+  "M7": 0.17
+ },
+ "grpo": {
+  "rr_all": 0.24,
+  "rr_easy": 0.1364,
+  "rr_medium": 0.4375,
+  "rr_hard": 0.0,
+  "mttr": 6.1667,
+  "da": 0.47,
+  "rc_f1": 0.6395,
+  "steps": 15.16
+ },
+ "react": {
+  "rr_all": 0.12,
+  "rr_easy": 0.3636,
+  "rr_medium": 0.0833,
+  "rr_hard": 0.0,
+  "mttr": 7.3333,
+  "da": 0.3,
+  "rc_f1": 0.4615,
+  "steps": 9.17
+ },
+ "rloo": {
+  "rr_all": 0.0,
+  "rr_easy": 0.0,
+  "rr_medium": 0.0,
+  "rr_hard": 0.0,
+  "mttr": 20.0,
+  "da": 0.5,
+  "rc_f1": 0.6667,
+  "steps": 20.0
+ },
+ "istar": {
+  "rr_all": 0.0,
+  "rr_easy": 0.0,
+  "rr_medium": 0.0,
+  "rr_hard": 0.0,
+  "mttr": 20.0,
+  "da": 0.0,
+  "rc_f1": 0.0,
+  "steps": 20.0
+ },
+ "agent_r1": {
+  "rr_all": 0.04,
+  "rr_easy": 0.0,
+  "rr_medium": 0.0833,
+  "rr_hard": 0.0,
+  "mttr": 7.5,
+  "da": 0.66,
+  "rc_f1": 0.7952,
+  "steps": 19.31
+ },
+ "sft_syn": {
+  "rr_all": 0.0,
+  "rr_easy": 0.0,
+  "rr_medium": 0.0,
+  "rr_hard": 0.0,
+  "mttr": 20.0,
+  "da": 0.0,
+  "rc_f1": 0.0,
+  "steps": 20.0
+ },
+ "noCF": {
+  "rr_all": 0.29,
+  "rr_easy": 0.1818,
+  "rr_medium": 0.5208,
+  "rr_hard": 0.0,
+  "mttr": 6.2069,
+  "da": 0.45,
+  "rc_f1": 0.6207,
+  "steps": 12.44
+ },
+ "M5": {
+  "rr_all": 0.1,
+  "rr_easy": 0.0,
+  "rr_medium": 0.2083,
+  "rr_hard": 0.0,
+  "mttr": 4.3,
+  "da": 0.29,
+  "rc_f1": 0.4496,
+  "steps": 13.55
+ },
+ "K5": {
+  "rr_all": 0.22,
+  "rr_easy": 0.4091,
+  "rr_medium": 0.2708,
+  "rr_hard": 0.0,
+  "mttr": 7.2273,
+  "da": 0.37,
+  "rc_f1": 0.5401,
+  "steps": 11.66
+ },
+ "RQ2": {
+  "pooled": 0.218,
+  "DIAGNOSE": 0.187
+ }
+}

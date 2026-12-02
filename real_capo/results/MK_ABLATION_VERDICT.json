@@ -1,0 +1,28 @@
+{
+  "_method": "best-of-{ep300,ep500} per config; eval_baseline.py 100-scenario seed42 strict+gate+minactive1 temp0; 与 capo_AB 同 harness",
+  "_note": "M/K 单 seed(42) 超参敏感性; M=反事实采样数, K=备选动作数; 默认 M3K3=capo_AB_s42",
+  "M3K3_default": {
+    "best": 0.2,
+    "ep300": 0.2,
+    "ep500": 0.19,
+    "source": "capo_AB_s42"
+  },
+  "M5_Msamples5": {
+    "best": 0.2,
+    "best_ckpt": "ep300",
+    "ep300": 0.2,
+    "ep500": 0.2
+  },
+  "M7_Msamples7": {
+    "best": 0.21,
+    "best_ckpt": "ep500",
+    "ep300": 0.12,
+    "ep500": 0.21
+  },
+  "K5_Kalt5": {
+    "best": 0.2,
+    "best_ckpt": "ep500",
+    "ep300": 0.13,
+    "ep500": 0.2
+  }
+}

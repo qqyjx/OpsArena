@@ -1,0 +1,32 @@
+{
+  "_method": "per-scenario paired bootstrap on 300 held-out scenarios (mean over 3 seeds)",
+  "n_scenarios_full": 300,
+  "means_full": {
+    "CAPO_AB": 0.21111111111111108,
+    "GRPO": 0.16333333333333333
+  },
+  "CAPO_vs_GRPO_full300": {
+    "diff": 0.04777777777777777,
+    "CI95": [
+      0.014444444444444444,
+      0.08222222222222221
+    ],
+    "P_a_greater": 0.9975,
+    "significant_p05": true
+  },
+  "n_scenarios_fresh200": 200,
+  "means_fresh200": {
+    "CAPO_AB": 0.22,
+    "GRPO": 0.13666666666666666
+  },
+  "CAPO_vs_GRPO_fresh200": {
+    "diff": 0.08333333333333334,
+    "CI95": [
+      0.039999999999999994,
+      0.125
+    ],
+    "P_a_greater": 1.0,
+    "significant_p05": true
+  },
+  "verdict": "300场景: CAPO-A+B=0.211 vs GRPO=0.163, diff=+0.048 CI[0.014444444444444444, 0.08222222222222221] P=0.998. ✅ 跨过 p<0.05 → 显著 SOTA!"
+}

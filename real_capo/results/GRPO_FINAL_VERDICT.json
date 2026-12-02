@@ -1,0 +1,112 @@
+{
+  "_generated_after": "unified re-eval, single harness + current HEAD sim, GRPO best-ckpt(early-stop)",
+  "harness": "num-scenarios=100 strict-resolution gate-time-bonus min-active=1 seed=42 temp=0 max-tok=80 t-max=20",
+  "CAPO_AB": {
+    "mean": 0.25,
+    "std": 0.0455,
+    "n_seeds": 3,
+    "per_seed_best": {
+      "42": {
+        "best_label": "capo_AB_s42_ep300",
+        "rr": 0.2,
+        "all": {
+          "capo_AB_s42_ep500": 0.19,
+          "capo_AB_s42_ep300": 0.2
+        }
+      },
+      "123": {
+        "best_label": "capo_AB_s123_ep300",
+        "rr": 0.31,
+        "all": {
+          "capo_AB_s123_ep500": 0.2,
+          "capo_AB_s123_ep300": 0.31
+        }
+      },
+      "7": {
+        "best_label": "capo_AB_s7_ep500",
+        "rr": 0.24,
+        "all": {
+          "capo_AB_s7_ep500": 0.24,
+          "capo_AB_s7_ep300": 0.21
+        }
+      }
+    },
+    "note": "igshape(broadcast+ig_shaping+fix_fork), best-ckpt per seed"
+  },
+  "CAPO_old": {
+    "mean": 0.22,
+    "std": 0.02,
+    "n_seeds": 2,
+    "per_seed": {
+      "42": 0.24,
+      "123": 0.2
+    },
+    "note": "无 A+B 的旧 CAPO (p2_full_v6) — 参考行"
+  },
+  "GRPO_best_ckpt": {
+    "mean": 0.21,
+    "std": 0.0216,
+    "n_seeds": 3,
+    "per_seed_best": {
+      "42": {
+        "best_label": "grpo_s42_ep200",
+        "rr": 0.24,
+        "all": {
+          "grpo_s42_ep200": 0.24,
+          "grpo_s42_ep300": 0.1,
+          "grpo_s42_latest": 0.17
+        }
+      },
+      "123": {
+        "best_label": "grpo_s123_ep150",
+        "rr": 0.2,
+        "all": {
+          "grpo_s123_ep100": 0.15,
+          "grpo_s123_ep150": 0.2,
+          "grpo_s123_ep200": 0.17
+        }
+      },
+      "7": {
+        "best_label": "grpo_s7_ep250",
+        "rr": 0.19,
+        "all": {
+          "grpo_s7_ep150": 0.13,
+          "grpo_s7_ep200": 0.17,
+          "grpo_s7_ep250": 0.19
+        }
+      }
+    },
+    "note": "early-stopping per seed; 两 seed late-collapse 故取 best ckpt(对 baseline 最有利=最保守)"
+  },
+  "noCF": {
+    "mean": 0.1733,
+    "std": 0.0759,
+    "n_seeds": 3,
+    "per_seed": {
+      "42": 0.28,
+      "123": 0.11,
+      "7": 0.13
+    }
+  },
+  "ranking": [
+    [
+      "CAPO-A+B",
+      0.25
+    ],
+    [
+      "GRPO(best)",
+      0.21
+    ],
+    [
+      "noCF",
+      0.1733
+    ]
+  ],
+  "CAPO_is_SOTA": true,
+  "CAPO_vs_GRPO_margin": 0.04000000000000001,
+  "margin_exceeds_pooled_std": false,
+  "pooled_std": 0.05036675490837185,
+  "top_method": "CAPO-A+B",
+  "verdict_text": "CAPO-A+B=0.25±0.0455 vs GRPO(best)=0.21±0.0216 vs noCF=0.1733. CAPO-A+B 领先，margin=0.040 ≤ pooled_std(0.050) 在噪声内,只能说 competitive/可描述SOTA ⚠️",
+  "missing": []
+}

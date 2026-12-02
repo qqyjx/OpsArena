@@ -1,0 +1,22 @@
+trainer:
+  model_path: Qwen/Qwen2.5-3B-Instruct
+  output_dir: real_capo/checkpoints/p0_smoke
+  lora_rank: 8
+  lora_alpha: 16
+  learning_rate: 5e-6
+  train_batch_size: 1
+  mini_batch_size: 1
+  kl_coef: 0.02
+  total_episodes: 0  # P0 is CPU-only; no training
+  checkpoint_every: 50
+  seed: 42
+capo:
+  M: 2
+  K: 2
+  alpha: 1.0
+  beta: 0.3
+  lambda_collateral: 0.5
+  beta_kl: 0.02
+  normalize_advantages: true
+  eps: 1.0e-6
+  t_max_steps: 30

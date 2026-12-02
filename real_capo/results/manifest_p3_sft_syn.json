@@ -1,0 +1,204 @@
+{
+  "snapshot_at": "2026-05-21T02:55:01-0400",
+  "host": "(removed)",
+  "kernel": "6.1.0-28-amd64",
+  "python": "3.11.15",
+  "git": {
+    "git_sha": "0b22088fedc68df9ebac747cc2b50f9f9373cd34",
+    "git_branch": "main",
+    "git_dirty": "yes",
+    "git_dirty_count": "55"
+  },
+  "lib_versions": {
+    "torch": "2.4.1+cu121",
+    "transformers": "5.5.4",
+    "peft": "0.19.1",
+    "numpy": "1.26.4",
+    "yaml": "6.0.3"
+  },
+  "scenario_manifest": {
+    "count": 1080,
+    "id_list_sha256": "2f59016d9e6ded6540aa970b547df37c7f19bcf519f72adc09d408e3a9bb83ef",
+    "first_id": "scenario_0000",
+    "last_id": "scenario_1079"
+  },
+  "gpu_snapshot": [
+    {
+      "idx": "0",
+      "name": "NVIDIA A800 80GB PCIe",
+      "uuid": "GPU-a9700a1a-e83d-0ec3-c006-d09807ca8c0e",
+      "memory_total_mb": "81920",
+      "memory_free_mb": "32709"
+    },
+    {
+      "idx": "1",
+      "name": "NVIDIA A800 80GB PCIe",
+      "uuid": "GPU-fb32fb8a-f1a6-8806-b14b-2a619f89ee5a",
+      "memory_total_mb": "81920",
+      "memory_free_mb": "32472"
+    },
+    {
+      "idx": "2",
+      "name": "NVIDIA A800 80GB PCIe",
+      "uuid": "GPU-e1b4029a-4050-c7cf-bc2a-ec0a82734812",
+      "memory_total_mb": "81920",
+      "memory_free_mb": "48508"
+    },
+    {
+      "idx": "3",
+      "name": "NVIDIA A800 80GB PCIe",
+      "uuid": "GPU-46d0322d-297a-bd97-c45b-ddad950e1374",
+      "memory_total_mb": "81920",
+      "memory_free_mb": "3940"
+    }
+  ],
+  "model_path": "meta-llama/Llama-3.1-8B-Instruct",
+  "model_safetensors_sha256_first_1mb": "1612600d1eb3b8614b299254e3f5446abfd62cb5b56b18dcc6d88b21493056d9",
+  "phase": "p3_sft_syn",
+  "adapters": [
+    {
+      "name": "adapter_ep100",
+      "path": "real_capo/checkpoints/p3_sft_syn/adapter_ep100",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "93c292211d5add5f6cd5743f21664a40788153fba6940172f7081ad75c2dfb7c",
+      "mtime": "2026-05-10T15:05:17-0400"
+    },
+    {
+      "name": "adapter_ep125",
+      "path": "real_capo/checkpoints/p3_sft_syn/adapter_ep125",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "c878c55a3577c52a97aef181ed4405da3023772405e17e1651f21c4aaffd4583",
+      "mtime": "2026-05-10T18:33:34-0400"
+    },
+    {
+      "name": "adapter_ep150",
+      "path": "real_capo/checkpoints/p3_sft_syn/adapter_ep150",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "c458b37df58155d580d006eefd7d5cf7b8cfed6d76e0098a4518c47c51bc124f",
+      "mtime": "2026-05-10T23:23:48-0400"
+    },
+    {
+      "name": "adapter_ep175",
+      "path": "real_capo/checkpoints/p3_sft_syn/adapter_ep175",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "ebeefe68c946aba5ae67ad1de6dd4747822c3f6116155ecfbc1920900fe7efe0",
+      "mtime": "2026-05-11T05:19:35-0400"
+    },
+    {
+      "name": "adapter_ep200",
+      "path": "real_capo/checkpoints/p3_sft_syn/adapter_ep200",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "e2e1382bac0cef832bc61259f8b6b98f7958c5f666a2bda0784c65583f0ebc40",
+      "mtime": "2026-05-11T11:15:49-0400"
+    },
+    {
+      "name": "adapter_ep225",
+      "path": "real_capo/checkpoints/p3_sft_syn/adapter_ep225",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "0bb3de34d4d6d01e432208e2668cf0555cee3bddfc93d738f0e667bb14fc6874",
+      "mtime": "2026-05-11T17:13:37-0400"
+    },
+    {
+      "name": "adapter_ep25",
+      "path": "real_capo/checkpoints/p3_sft_syn/adapter_ep25",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "ccbb1134816b7e4493fd32eff8bd21e910182f4bf8fbf303089d08674bab7cb0",
+      "mtime": "2026-05-10T03:39:58-0400"
+    },
+    {
+      "name": "adapter_ep250",
+      "path": "real_capo/checkpoints/p3_sft_syn/adapter_ep250",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "e6db342d1ef832ba462df72f2645d886a36906857d6f4b7650ea8e359979746f",
+      "mtime": "2026-05-11T23:11:58-0400"
+    },
+    {
+      "name": "adapter_ep275",
+      "path": "real_capo/checkpoints/p3_sft_syn/adapter_ep275",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "e436f19582bef0185c0c7d14c243af26fa27324b4e06834dd2cc4560196944a5",
+      "mtime": "2026-05-12T05:08:57-0400"
+    },
+    {
+      "name": "adapter_ep300",
+      "path": "real_capo/checkpoints/p3_sft_syn/adapter_ep300",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "cd3e30c405a34591fc7f1874241800cda87898a04f3a837b7f3404d6b7117249",
+      "mtime": "2026-05-12T11:04:19-0400"
+    },
+    {
+      "name": "adapter_ep325",
+      "path": "real_capo/checkpoints/p3_sft_syn/adapter_ep325",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "57cdb2015beef310171c162501cf11d1b0cbbd0f1a13f1b4e82872e236b614e1",
+      "mtime": "2026-05-12T17:00:33-0400"
+    },
+    {
+      "name": "adapter_ep350",
+      "path": "real_capo/checkpoints/p3_sft_syn/adapter_ep350",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "fee02dcd672fbe71233eb9015b11ea0bfa2f038200766a5ba79080891b379f9a",
+      "mtime": "2026-05-12T22:57:20-0400"
+    },
+    {
+      "name": "adapter_ep375",
+      "path": "real_capo/checkpoints/p3_sft_syn/adapter_ep375",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "156ebeee92c1a711822b00275c2aad4ee13eb02a1c85279f4e0da167be5f5560",
+      "mtime": "2026-05-13T04:50:14-0400"
+    },
+    {
+      "name": "adapter_ep400",
+      "path": "real_capo/checkpoints/p3_sft_syn/adapter_ep400",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "fd1324296b3c0561c9b944370d4e9660717dbe7df2bf9dd2f8e3580c0e342544",
+      "mtime": "2026-05-13T10:39:26-0400"
+    },
+    {
+      "name": "adapter_ep425",
+      "path": "real_capo/checkpoints/p3_sft_syn/adapter_ep425",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "708cb8c0121be6e1ca7d8428de0fe5a98ee28cbf05d5d90b91cb55fe7a3da6a3",
+      "mtime": "2026-05-13T15:48:12-0400"
+    },
+    {
+      "name": "adapter_ep450",
+      "path": "real_capo/checkpoints/p3_sft_syn/adapter_ep450",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "02edd2baddd2c7917d6053c19bbe447b4404840e01a9c12ba4b39417cfd3de77",
+      "mtime": "2026-05-13T20:23:47-0400"
+    },
+    {
+      "name": "adapter_ep475",
+      "path": "real_capo/checkpoints/p3_sft_syn/adapter_ep475",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "ba957ff404d221fb96ba95417f4e2fddc966f61aadf56f4a0bef9b47928d31b5",
+      "mtime": "2026-05-14T00:58:56-0400"
+    },
+    {
+      "name": "adapter_ep50",
+      "path": "real_capo/checkpoints/p3_sft_syn/adapter_ep50",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "4a5e2d2c51bed8ab62c4dbde4430fd3d3220474e6bc654d5c008b00f27933275",
+      "mtime": "2026-05-10T07:46:17-0400"
+    },
+    {
+      "name": "adapter_ep500",
+      "path": "real_capo/checkpoints/p3_sft_syn/adapter_ep500",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "20805c15f723ee5e7ae3bfe9c08bfacb24a8b2060c0d84d7ab190f2b62a21ddf",
+      "mtime": "2026-05-14T04:28:07-0400"
+    },
+    {
+      "name": "adapter_ep75",
+      "path": "real_capo/checkpoints/p3_sft_syn/adapter_ep75",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "039eb0de476083bc58d85ec4da84454271202530f69fea697e9c0af60e25806d",
+      "mtime": "2026-05-10T11:35:13-0400"
+    }
+  ],
+  "n_adapters": 20,
+  "resume_state": {
+    "next_episode": 500
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "snapshot_at": "2026-05-21T02:55:01-0400",
+  "host": "(removed)",
+  "kernel": "6.1.0-28-amd64",
+  "python": "3.11.15",
+  "git": {
+    "git_sha": "0b22088fedc68df9ebac747cc2b50f9f9373cd34",
+    "git_branch": "main",
+    "git_dirty": "yes",
+    "git_dirty_count": "55"
+  },
+  "lib_versions": {
+    "torch": "2.4.1+cu121",
+    "transformers": "5.5.4",
+    "peft": "0.19.1",
+    "numpy": "1.26.4",
+    "yaml": "6.0.3"
+  },
+  "scenario_manifest": {
+    "count": 1080,
+    "id_list_sha256": "2f59016d9e6ded6540aa970b547df37c7f19bcf519f72adc09d408e3a9bb83ef",
+    "first_id": "scenario_0000",
+    "last_id": "scenario_1079"
+  },
+  "gpu_snapshot": [
+    {
+      "idx": "0",
+      "name": "NVIDIA A800 80GB PCIe",
+      "uuid": "GPU-a9700a1a-e83d-0ec3-c006-d09807ca8c0e",
+      "memory_total_mb": "81920",
+      "memory_free_mb": "32709"
+    },
+    {
+      "idx": "1",
+      "name": "NVIDIA A800 80GB PCIe",
+      "uuid": "GPU-fb32fb8a-f1a6-8806-b14b-2a619f89ee5a",
+      "memory_total_mb": "81920",
+      "memory_free_mb": "32472"
+    },
+    {
+      "idx": "2",
+      "name": "NVIDIA A800 80GB PCIe",
+      "uuid": "GPU-e1b4029a-4050-c7cf-bc2a-ec0a82734812",
+      "memory_total_mb": "81920",
+      "memory_free_mb": "48508"
+    },
+    {
+      "idx": "3",
+      "name": "NVIDIA A800 80GB PCIe",
+      "uuid": "GPU-46d0322d-297a-bd97-c45b-ddad950e1374",
+      "memory_total_mb": "81920",
+      "memory_free_mb": "3940"
+    }
+  ],
+  "model_path": "meta-llama/Llama-3.1-8B-Instruct",
+  "model_safetensors_sha256_first_1mb": "1612600d1eb3b8614b299254e3f5446abfd62cb5b56b18dcc6d88b21493056d9",
+  "phase": "p2_full",
+  "adapters": [
+    {
+      "name": "adapter_ep100",
+      "path": "real_capo/checkpoints/p2_full/adapter_ep100",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "c402de7496a7376530ed0e2249ce70aff37c37dc3895296aa2b124cdfa4bfd95",
+      "mtime": "2026-05-05T10:03:52-0400"
+    },
+    {
+      "name": "adapter_ep150",
+      "path": "real_capo/checkpoints/p2_full/adapter_ep150",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "8515b90ae00523e5ac23eb2cb143efa54c4a0fab3dbfa335127eae8de13d4b9a",
+      "mtime": "2026-05-05T18:32:49-0400"
+    },
+    {
+      "name": "adapter_ep200",
+      "path": "real_capo/checkpoints/p2_full/adapter_ep200",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "0c5f00be8850c42a9b6ee192a834d2f1006a8546a2df65b79356b77bf0db5f9f",
+      "mtime": "2026-05-06T05:16:12-0400"
+    },
+    {
+      "name": "adapter_ep250",
+      "path": "real_capo/checkpoints/p2_full/adapter_ep250",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "e27d5080141247f569010c932df8f9358da59723574d7cbd08d943461318b943",
+      "mtime": "2026-05-06T18:46:45-0400"
+    },
+    {
+      "name": "adapter_ep50",
+      "path": "real_capo/checkpoints/p2_full/adapter_ep50",
+      "size_bytes": 109086416,
+      "sha256_first_1mb": "5dc4d436fd270ee022b008e768b4dad2361951aecb26a0261487bc521789b39e",
+      "mtime": "2026-05-05T03:04:30-0400"
+    }
+  ],
+  "n_adapters": 5,
+  "resume_state": {
+    "next_episode": 250
+  }
+}

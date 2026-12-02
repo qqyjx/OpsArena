@@ -1,0 +1,238 @@
+{
+  "phase": "RQ2_v3_joint_decomposition",
+  "adapter": "real_capo/checkpoints/p2_full_v6/adapter_ep500",
+  "num_episodes": 3,
+  "num_records": 9,
+  "status": "ACTUAL",
+  "smoke": true,
+  "advantage_by_action": {
+    "DIAGNOSE": {
+      "n": 3,
+      "mean": 0.1311111111111111,
+      "std": 0.17577517907897833
+    },
+    "NOOP": {
+      "n": 6,
+      "mean": -0.05500000000000007,
+      "std": 0.10488088481701512
+    }
+  },
+  "records_sample": [
+    {
+      "ep": 0,
+      "t_star": 2,
+      "action_type": "NOOP",
+      "advantage": 0.014999999999999902,
+      "delta_ig": 0.0,
+      "delta_vrem": 0.0,
+      "ig_taken": 0.0,
+      "vrem_taken": 0.0,
+      "ig_all": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vrem_all": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_candidates": 5,
+      "n_revealed_before": 0
+    },
+    {
+      "ep": 0,
+      "t_star": 9,
+      "action_type": "NOOP",
+      "advantage": 0.014999999999999902,
+      "delta_ig": 0.0,
+      "delta_vrem": 0.0,
+      "ig_taken": 0.0,
+      "vrem_taken": 0.0,
+      "ig_all": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vrem_all": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_candidates": 5,
+      "n_revealed_before": 1
+    },
+    {
+      "ep": 0,
+      "t_star": 11,
+      "action_type": "DIAGNOSE",
+      "advantage": 0.030000000000000027,
+      "delta_ig": 0.0,
+      "delta_vrem": -0.25,
+      "ig_taken": 0.0,
+      "vrem_taken": 0.0,
+      "ig_all": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vrem_all": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "n_candidates": 5,
+      "n_revealed_before": 1
+    },
+    {
+      "ep": 1,
+      "t_star": 1,
+      "action_type": "DIAGNOSE",
+      "advantage": -0.015,
+      "delta_ig": 0.0,
+      "delta_vrem": -0.25,
+      "ig_taken": 0.0,
+      "vrem_taken": 0.0,
+      "ig_all": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vrem_all": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "n_candidates": 5,
+      "n_revealed_before": 1
+    },
+    {
+      "ep": 1,
+      "t_star": 9,
+      "action_type": "NOOP",
+      "advantage": -0.135,
+      "delta_ig": 0.0,
+      "delta_vrem": 0.0,
+      "ig_taken": 0.0,
+      "vrem_taken": 0.0,
+      "ig_all": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vrem_all": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_candidates": 5,
+      "n_revealed_before": 1
+    },
+    {
+      "ep": 1,
+      "t_star": 17,
+      "action_type": "NOOP",
+      "advantage": -0.255,
+      "delta_ig": 0.0,
+      "delta_vrem": 0.0,
+      "ig_taken": 0.0,
+      "vrem_taken": 0.0,
+      "ig_all": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vrem_all": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_candidates": 5,
+      "n_revealed_before": 1
+    },
+    {
+      "ep": 2,
+      "t_star": 2,
+      "action_type": "DIAGNOSE",
+      "advantage": 0.3783333333333333,
+      "delta_ig": 0.0,
+      "delta_vrem": -0.25,
+      "ig_taken": 0.0,
+      "vrem_taken": 0.0,
+      "ig_all": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vrem_all": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "n_candidates": 5,
+      "n_revealed_before": 1
+    },
+    {
+      "ep": 2,
+      "t_star": 3,
+      "action_type": "NOOP",
+      "advantage": 0.014999999999999902,
+      "delta_ig": 0.0,
+      "delta_vrem": 0.0,
+      "ig_taken": 0.0,
+      "vrem_taken": 0.0,
+      "ig_all": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vrem_all": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_candidates": 5,
+      "n_revealed_before": 1
+    },
+    {
+      "ep": 2,
+      "t_star": 7,
+      "action_type": "NOOP",
+      "advantage": 0.014999999999999902,
+      "delta_ig": 0.0,
+      "delta_vrem": 0.0,
+      "ig_taken": 0.0,
+      "vrem_taken": 0.0,
+      "ig_all": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vrem_all": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_candidates": 5,
+      "n_revealed_before": 1
+    }
+  ]
+}

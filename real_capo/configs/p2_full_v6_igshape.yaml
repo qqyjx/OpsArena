@@ -1,0 +1,82 @@
+# P2 full v6 IG-SHAPE — fresh-from-base retrain on the hardened simulator with
+# the credit-assignment fix (Method B) and IG potential-based shaping (Method A).
+#
+# Motivation. On the unified pinned-HEAD sim (100 scenarios) the v6_clean full
+# CAPO (19.8%) was BEATEN by its own noCF ablation (29%) and by GRPO (24%). The
+# counterfactual advantage was a net negative because:
+#   (1) forks were placed only at max-entropy exploration steps, so the rare
+#       α·resolved credit never landed on the action that actually fixed the
+#       fault; with ~98% sparse resolution, A^cf = main − mean(K cf) collapsed
+#       to the −λ·collateral term and trained toward "do nothing".
+#   (2) there was no dense diagnostic signal, so the policy got no gradient for
+#       the information-acquisition behaviour the paper's Theorem 1 rewards.
+#
+# Fixes vs p2_full_v6_clean.yaml (everything else identical, fresh-start):
+#   B1. capo.include_fix_fork=true — on a resolved episode the on-trajectory
+#       fix action (last non-NOOP before resolution) is FORCED into the fork
+#       set, so the resolution credit lands on the real repair action.
+#   B2. capo.broadcast_coef=0.5 — GRPO-style group-relative outcome advantage
+#       (J_main − mean of all rollouts) broadcast to every on-trajectory fork
+#       as a refinement on top of A^cf, routing the sparse outcome to all steps.
+#   A.  capo.ig_shaping_coef=0.3, ig_gamma=0.99 — dense potential-based shaping
+#       F = γ·Φ(s') − Φ(s), Φ = negative posterior entropy over root causes.
+#       Telescoping (policy-invariant, no 1-step shortcut) and gated on a
+#       DIAGNOSE that hit a true root-cause service (diagnose-before-fix
+#       invariant). This is the empirical realization of the Theorem-1 IG term.
+#   LR. learning_rate 1.0e-6 (was 5.0e-7) — aligned with GRPO so CAPO does not
+#       learn at half speed.
+#
+# All simulator hardening flags (strict_resolution, gate_time_bonus_on_diagnose,
+# min_active_actions_for_resolved), the Schulman-k3 KL, entropy bonus and the
+# dead-advantage gate are inherited unchanged from v6_clean.
+
+trainer:
+  model_path: meta-llama/Llama-3.1-8B-Instruct
+  output_dir: real_capo/checkpoints/p2_v6_igshape
+  # init_from_adapter: intentionally omitted — fresh LoRA from base.
+  lora_rank: 32
+  lora_alpha: 64
+  learning_rate: 1.0e-6           # was 5.0e-7; aligned with GRPO
+  train_batch_size: 4
+  mini_batch_size: 1
+  kl_coef: 0.01
+  ent_coef: 0.005
+  adv_dead_threshold: 0.005       # skip update if |adv|_mean below this
+  total_episodes: 500
+  checkpoint_every: 25
+  seed: 42
+capo:
+  M: 3
+  K: 3
+  alpha: 1.0
+  beta: 0.3
+  lambda_collateral: 0.5
+  beta_kl: 0.01
+  normalize_advantages: true
+  eps: 1.0e-6
+  t_max_steps: 20
+  # Method B — credit assignment to the real fix action + GRPO-style broadcast.
+  include_fix_fork: true
+  broadcast_coef: 0.5
+  # Method A — IG potential-based shaping (telescoping, diagnose-gated).
+  ig_shaping_coef: 0.3
+  ig_gamma: 0.99
+rollout:
+  force_hf: true
+  max_new_tokens: 80
+  temperature: 1.0
+  enable_lora: true
+  max_lora_rank: 32
+simulator:
+  max_steps: 20
+  max_time: 20.0
+  strict_resolution: true
+  gate_time_bonus_on_diagnose: true
+  min_active_actions_for_resolved: 1
+  # The reported runs used the criterion before the correction: keep true to reproduce them.
+  # Set false (default of the simulator) for the corrected criterion (no active fault at the end).
+  legacy_clock_resolution: true
+data:
+  dataset: opsarena_full
+  num_scenarios: 847
+  seeds: [42, 123, 456]

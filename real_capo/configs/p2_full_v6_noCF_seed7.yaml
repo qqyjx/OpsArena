@@ -1,0 +1,68 @@
+# P2 full v6 — fresh-from-base retrain on hardened simulator.
+# Differences vs v5_fixedsim:
+#   1. NO warmstart from v4 adapter_ep250 (its NOOP-hack prior was the seed
+#      for v5 collapse). Train from a brand new LoRA on base Llama-3.1-8B.
+#   2. simulator.strict_resolution=True — episode only counts as resolved if
+#      (a) ≥1 DIAGNOSE hit a true root-cause service, AND
+#      (b) ≥1 non-NOOP action was issued.
+#      Closes the J=1.285 1-step-restart-on-lucky-service exploit that the
+#      v5 LoRA learned to fish for.
+#   3. simulator.gate_time_bonus_on_diagnose=True — zero out β·time bonus
+#      when diagnose-before-fix fails, so even if `_is_system_healthy()`
+#      somehow trips, length-cheat cannot be rewarded.
+#   4. KL surrogate replaced (in p2_train.py) with Schulman k3 estimator,
+#      mean over completion tokens (was: |sum(logp_pi) - sum(logp_ref)| ⇒
+#      sequence-length-scaled, never zero, dominant when |adv|→0).
+#   5. Entropy bonus added (ent_coef=0.005) to widen the policy mode and
+#      slow collapse when batch advantage degenerates.
+#   6. Dead-advantage gate: skip the loss step when |adv|_mean < threshold
+#      (was: KL kept pushing LoRA → base even when PG≈0).
+#   7. Lower LR (5e-7 vs v5 1e-6) — v5 changed too fast once it found the
+#      hack. Slower learning + harder reward = robust learning curve.
+#   8. kl_coef 0.01 (was 0.04) — k3 KL is well-scaled, so we don't need
+#      the large coef that compensated for the broken surrogate.
+
+trainer:
+  model_path: meta-llama/Llama-3.1-8B-Instruct
+  output_dir: real_capo/checkpoints/p2_full_v6_noCF_seed7
+  # init_from_adapter: intentionally omitted — fresh LoRA from base.
+  lora_rank: 32
+  lora_alpha: 64
+  learning_rate: 5.0e-7
+  train_batch_size: 4
+  mini_batch_size: 1
+  kl_coef: 0.01
+  ent_coef: 0.005
+  adv_dead_threshold: 0.005     # skip update if |adv|_mean below this
+  total_episodes: 200
+  checkpoint_every: 25
+  seed: 7
+capo:
+  M: 0
+  K: 0
+  alpha: 1.0
+  beta: 0.3
+  lambda_collateral: 0.5
+  beta_kl: 0.01
+  normalize_advantages: true
+  eps: 1.0e-6
+  t_max_steps: 20
+rollout:
+  force_hf: true
+  max_new_tokens: 80
+  temperature: 1.0    # higher than v5 (0.8) for cold-start exploration
+  enable_lora: true
+  max_lora_rank: 32
+simulator:
+  max_steps: 20
+  max_time: 20.0
+  strict_resolution: true
+  gate_time_bonus_on_diagnose: true
+  min_active_actions_for_resolved: 1
+  # The reported runs used the criterion before the correction: keep true to reproduce them.
+  # Set false (default of the simulator) for the corrected criterion (no active fault at the end).
+  legacy_clock_resolution: true
+data:
+  dataset: opsarena_full
+  num_scenarios: 847
+  seeds: [42, 123, 456]

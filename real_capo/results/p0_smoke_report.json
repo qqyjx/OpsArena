@@ -1,0 +1,79 @@
+{
+  "phase": "P0",
+  "generated": "2026-04-23T12:33:32-0400",
+  "all_ok": true,
+  "checks": [
+    {
+      "name": "imports",
+      "ok": true,
+      "duration_ms": 1556.9226960651577,
+      "detail": {
+        "numpy": "1.26.4",
+        "torch": "2.4.1+cu121",
+        "modules_loaded": [
+          "real_capo.core.simulator_wrapper",
+          "real_capo.core.capo_algorithm",
+          "real_capo.core.opsarena_mini",
+          "real_capo.training.vllm_rollout",
+          "real_capo.training.verl_trainer"
+        ]
+      }
+    },
+    {
+      "name": "simulator_load",
+      "ok": true,
+      "duration_ms": 29.333710903301835,
+      "detail": {
+        "scenarios": 1080,
+        "expected_range": "800-900"
+      }
+    },
+    {
+      "name": "mini_dataset",
+      "ok": true,
+      "duration_ms": 57.45521606877446,
+      "detail": {
+        "size": 50,
+        "target": 50,
+        "deterministic": true
+      }
+    },
+    {
+      "name": "capo_math",
+      "ok": true,
+      "duration_ms": 18.153029959648848,
+      "detail": {
+        "outcome_ordering": true,
+        "fork_picks": [
+          1,
+          3,
+          5
+        ],
+        "adv_mean_abs": 4.4408920985006264e-17,
+        "adv_std": 0.9999992928937188,
+        "ig_concentration": 0.44584637246456427
+      }
+    },
+    {
+      "name": "checkpoint_roundtrip",
+      "ok": true,
+      "duration_ms": 0.28201588429510593,
+      "detail": {
+        "blob_bytes": 643,
+        "digest": "6db3bdf8b498124a1b6c4d74d646d218e6f717fb3ab4651da6ae0ff42a15e1b6",
+        "round_trip_stable": true
+      }
+    },
+    {
+      "name": "configs_parse",
+      "ok": true,
+      "duration_ms": 5.075005814433098,
+      "detail": {
+        "parsed": [
+          "p0_smoke.yaml",
+          "p1_toy.yaml"
+        ]
+      }
+    }
+  ]
+}

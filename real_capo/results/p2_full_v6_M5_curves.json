@@ -1,0 +1,507 @@
+{
+  "phase": "P2",
+  "smoke": false,
+  "curves": [
+    {
+      "episode": 4,
+      "avg_loss": 1.7020833333333334,
+      "batch_size_effective": 15,
+      "batch_adv_mean_abs": 0.2657777777777778,
+      "kl_mean": 0.0015553792317708334,
+      "ent_mean": 1.2890625,
+      "elapsed_s": 1305.1083331108093,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 8,
+      "avg_loss": -5.708333333333333,
+      "batch_size_effective": 12,
+      "batch_adv_mean_abs": 0.22013888888888886,
+      "kl_mean": 0.0012772878011067708,
+      "ent_mean": 1.1969401041666667,
+      "elapsed_s": 1711.1084892749786,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 12,
+      "avg_loss": 14.676795372596153,
+      "batch_size_effective": 13,
+      "batch_adv_mean_abs": 0.1565384615384615,
+      "kl_mean": 0.0010305551382211538,
+      "ent_mean": 1.2570612980769231,
+      "elapsed_s": 2133.7372765541077,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 16,
+      "avg_loss": 9.53125,
+      "batch_size_effective": 14,
+      "batch_adv_mean_abs": 0.0995238095238095,
+      "kl_mean": 0.001590592520577567,
+      "ent_mean": 1.0697544642857142,
+      "elapsed_s": 2636.5528812408447,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 20,
+      "avg_loss": 12.704326923076923,
+      "batch_size_effective": 13,
+      "batch_adv_mean_abs": 0.005000000000000015,
+      "kl_mean": 0.0014391679030198317,
+      "ent_mean": 1.2217548076923077,
+      "elapsed_s": 3081.636148452759,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 24,
+      "avg_loss": -10.170833333333333,
+      "batch_size_effective": 15,
+      "batch_adv_mean_abs": 0.2656666666666666,
+      "kl_mean": 0.0028074900309244793,
+      "ent_mean": 1.28984375,
+      "elapsed_s": 3554.7772471904755,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 28,
+      "avg_loss": -0.48333333333333334,
+      "batch_size_effective": 15,
+      "batch_adv_mean_abs": 0.1565555555555555,
+      "kl_mean": 0.0017318407694498698,
+      "ent_mean": 1.1661458333333334,
+      "elapsed_s": 3912.7974767684937,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 32,
+      "avg_loss": 3.0,
+      "batch_size_effective": 14,
+      "batch_adv_mean_abs": 0.0764285714285714,
+      "kl_mean": 0.0017310551234654018,
+      "ent_mean": 1.2580915178571428,
+      "elapsed_s": 4246.808798789978,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 36,
+      "avg_loss": 2.1979166666666665,
+      "batch_size_effective": 12,
+      "batch_adv_mean_abs": 0.005416666666666671,
+      "kl_mean": 0.002326488494873047,
+      "ent_mean": 1.091796875,
+      "elapsed_s": 4528.860025405884,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 40,
+      "avg_loss": -13.459821428571429,
+      "batch_size_effective": 14,
+      "batch_adv_mean_abs": 0.028809523809523792,
+      "kl_mean": 0.0021055766514369418,
+      "ent_mean": 1.1467633928571428,
+      "elapsed_s": 4865.814658164978,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 44,
+      "avg_loss": 2.494485294117647,
+      "batch_size_effective": 17,
+      "batch_adv_mean_abs": 0.2948039215686274,
+      "kl_mean": 0.0014345505658318015,
+      "ent_mean": 1.3740808823529411,
+      "elapsed_s": 5492.433749675751,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 48,
+      "avg_loss": 8.113636363636363,
+      "batch_size_effective": 11,
+      "batch_adv_mean_abs": 0.21075757575757575,
+      "kl_mean": 0.0013975663618607955,
+      "ent_mean": 1.3080610795454546,
+      "elapsed_s": 5746.526424884796,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 52,
+      "avg_loss": 13.520833333333334,
+      "batch_size_effective": 12,
+      "batch_adv_mean_abs": 0.14222222222222225,
+      "kl_mean": 0.0013683636983235676,
+      "ent_mean": 1.0152994791666667,
+      "elapsed_s": 5998.49404668808,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 56,
+      "avg_loss": 8.0,
+      "batch_size_effective": 12,
+      "batch_adv_mean_abs": 0.19527777777777777,
+      "kl_mean": 0.0016886393229166667,
+      "ent_mean": 1.01171875,
+      "elapsed_s": 6260.436331510544,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 60,
+      "avg_loss": -10.61111111111111,
+      "batch_size_effective": 9,
+      "batch_adv_mean_abs": 0.04148148148148148,
+      "kl_mean": 0.0019052293565538195,
+      "ent_mean": 1.0008680555555556,
+      "elapsed_s": 6440.195110321045,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 64,
+      "avg_loss": 16.31640625,
+      "batch_size_effective": 8,
+      "batch_adv_mean_abs": 0.00687500000000001,
+      "kl_mean": 0.001415252685546875,
+      "ent_mean": 1.180908203125,
+      "elapsed_s": 6587.747970819473,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 68,
+      "avg_loss": -1.51875,
+      "batch_size_effective": 10,
+      "batch_adv_mean_abs": 0.0065000000000000144,
+      "kl_mean": 0.00263519287109375,
+      "ent_mean": 1.366796875,
+      "elapsed_s": 6785.45546746254,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 72,
+      "avg_loss": 0.3482142857142857,
+      "batch_size_effective": 14,
+      "batch_adv_mean_abs": 0.00535714285714286,
+      "kl_mean": 0.002620969499860491,
+      "ent_mean": 1.23828125,
+      "elapsed_s": 7129.398310184479,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 76,
+      "avg_loss": 16.432692307692307,
+      "batch_size_effective": 13,
+      "batch_adv_mean_abs": 0.23320512820512818,
+      "kl_mean": 0.0018338423508864183,
+      "ent_mean": 1.4945913461538463,
+      "elapsed_s": 7955.043315649033,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 80,
+      "avg_loss": -8.740885416666666,
+      "batch_size_effective": 12,
+      "batch_adv_mean_abs": 0.19611111111111112,
+      "kl_mean": 0.003253936767578125,
+      "ent_mean": 1.2317708333333333,
+      "elapsed_s": 8209.744601249695,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 84,
+      "avg_loss": -1.0909090909090908,
+      "batch_size_effective": 11,
+      "batch_adv_mean_abs": 0.0963636363636363,
+      "kl_mean": 0.002734097567471591,
+      "ent_mean": 1.3394886363636365,
+      "elapsed_s": 8456.380019187927,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 88,
+      "avg_loss": -3.175,
+      "batch_size_effective": 10,
+      "batch_adv_mean_abs": 0.10549999999999997,
+      "kl_mean": 0.0035045623779296877,
+      "ent_mean": 1.265234375,
+      "elapsed_s": 8651.134771108627,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 92,
+      "avg_loss": -10.553571428571429,
+      "batch_size_effective": 14,
+      "batch_adv_mean_abs": 0.1475,
+      "kl_mean": 0.002109800066266741,
+      "ent_mean": 1.2904575892857142,
+      "elapsed_s": 8996.48332810402,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 96,
+      "avg_loss": 0.7980769230769231,
+      "batch_size_effective": 13,
+      "batch_adv_mean_abs": 0.12935897435897437,
+      "kl_mean": 0.002239374014047476,
+      "ent_mean": 1.2331730769230769,
+      "elapsed_s": 9271.4523935318,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 100,
+      "avg_loss": 7.96875,
+      "batch_size_effective": 10,
+      "batch_adv_mean_abs": 0.2,
+      "kl_mean": 0.0020313262939453125,
+      "ent_mean": 1.281640625,
+      "elapsed_s": 9464.7210085392,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 104,
+      "avg_loss": 7.965277777777778,
+      "batch_size_effective": 9,
+      "batch_adv_mean_abs": 0.11777777777777773,
+      "kl_mean": 0.0015352037217881945,
+      "ent_mean": 1.0911458333333333,
+      "elapsed_s": 9641.722004652023,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 108,
+      "avg_loss": -3.451923076923077,
+      "batch_size_effective": 13,
+      "batch_adv_mean_abs": 0.00538461538461539,
+      "kl_mean": 0.002495398888221154,
+      "ent_mean": 1.2728365384615385,
+      "elapsed_s": 9948.811359167099,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 112,
+      "avg_loss": -10.46875,
+      "batch_size_effective": 13,
+      "batch_adv_mean_abs": 0.13128205128205128,
+      "kl_mean": 0.001735687255859375,
+      "ent_mean": 1.2097355769230769,
+      "elapsed_s": 10248.192771673203,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 116,
+      "avg_loss": -5.722916666666666,
+      "batch_size_effective": 15,
+      "batch_adv_mean_abs": 0.2414444444444444,
+      "kl_mean": 0.0016133626302083333,
+      "ent_mean": 1.490625,
+      "elapsed_s": 10607.381501436234,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 120,
+      "avg_loss": 5.517045454545454,
+      "batch_size_effective": 11,
+      "batch_adv_mean_abs": 0.15378787878787878,
+      "kl_mean": 0.0022003867409446025,
+      "ent_mean": 1.0600142045454546,
+      "elapsed_s": 10832.716593503952,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 124,
+      "avg_loss": 4.8375,
+      "batch_size_effective": 10,
+      "batch_adv_mean_abs": 0.03733333333333334,
+      "kl_mean": 0.002390289306640625,
+      "ent_mean": 1.368359375,
+      "elapsed_s": 11048.87675833702,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 128,
+      "avg_loss": -4.1125,
+      "batch_size_effective": 10,
+      "batch_adv_mean_abs": 0.101,
+      "kl_mean": 0.0018390655517578126,
+      "ent_mean": 1.351171875,
+      "elapsed_s": 11265.191299200058,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 132,
+      "avg_loss": -1.5044642857142858,
+      "batch_size_effective": 14,
+      "batch_adv_mean_abs": 0.0742857142857143,
+      "kl_mean": 0.002400262015206473,
+      "ent_mean": 1.2253069196428572,
+      "elapsed_s": 11604.730659008026,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 136,
+      "avg_loss": 19.5875,
+      "batch_size_effective": 10,
+      "batch_adv_mean_abs": 0.006,
+      "kl_mean": 0.00234222412109375,
+      "ent_mean": 1.328515625,
+      "elapsed_s": 11956.051062345505,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 140,
+      "avg_loss": 5.546875,
+      "batch_size_effective": 8,
+      "batch_adv_mean_abs": 0.007500000000000003,
+      "kl_mean": 0.0018472671508789062,
+      "ent_mean": 1.1484375,
+      "elapsed_s": 12211.619174957275,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 144,
+      "avg_loss": 8.5085817972819,
+      "batch_size_effective": 12,
+      "batch_adv_mean_abs": 0.00583333333333335,
+      "kl_mean": 0.001689910888671875,
+      "ent_mean": 0.90625,
+      "elapsed_s": 12624.646460056305,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 148,
+      "avg_loss": 7.945833333333334,
+      "batch_size_effective": 15,
+      "batch_adv_mean_abs": 0.1983333333333333,
+      "kl_mean": 0.0017147064208984375,
+      "ent_mean": 1.2518229166666666,
+      "elapsed_s": 13111.149983882904,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 152,
+      "avg_loss": -6.110576923076923,
+      "batch_size_effective": 13,
+      "batch_adv_mean_abs": 0.15499999999999992,
+      "kl_mean": 0.001952831561748798,
+      "ent_mean": 1.1559495192307692,
+      "elapsed_s": 13544.477016925812,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 156,
+      "avg_loss": -16.21875,
+      "batch_size_effective": 9,
+      "batch_adv_mean_abs": 0.18907407407407406,
+      "kl_mean": 0.004730648464626736,
+      "ent_mean": 1.3433159722222223,
+      "elapsed_s": 13815.664780378342,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 160,
+      "avg_loss": 8.828125,
+      "batch_size_effective": 12,
+      "batch_adv_mean_abs": 0.005416666666666678,
+      "kl_mean": 0.0025348663330078125,
+      "ent_mean": 1.2923177083333333,
+      "elapsed_s": 14225.72933959961,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 164,
+      "avg_loss": 13.73125,
+      "batch_size_effective": 10,
+      "batch_adv_mean_abs": 0.006000000000000028,
+      "kl_mean": 0.003618621826171875,
+      "ent_mean": 1.35546875,
+      "elapsed_s": 14533.35669350624,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 168,
+      "avg_loss": -1.4943181818181819,
+      "batch_size_effective": 11,
+      "batch_adv_mean_abs": 0.15242424242424235,
+      "kl_mean": 0.003099268132990057,
+      "ent_mean": 1.2027698863636365,
+      "elapsed_s": 14907.203256130219,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 172,
+      "avg_loss": 0.921875,
+      "batch_size_effective": 8,
+      "batch_adv_mean_abs": 0.04729166666666665,
+      "kl_mean": 0.003147125244140625,
+      "ent_mean": 1.111083984375,
+      "elapsed_s": 15159.427597999573,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 176,
+      "avg_loss": -2.3819444444444446,
+      "batch_size_effective": 9,
+      "batch_adv_mean_abs": 0.00666666666666667,
+      "kl_mean": 0.004556443956163194,
+      "ent_mean": 1.1675347222222223,
+      "elapsed_s": 15446.693844079971,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 180,
+      "avg_loss": -3.734375,
+      "batch_size_effective": 12,
+      "batch_adv_mean_abs": 0.08874999999999995,
+      "kl_mean": 0.009667714436848959,
+      "ent_mean": 1.17578125,
+      "elapsed_s": 15824.941426992416,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 184,
+      "avg_loss": -2.2916666666666665,
+      "batch_size_effective": 6,
+      "batch_adv_mean_abs": 0.1749999999999999,
+      "kl_mean": 0.005584716796875,
+      "ent_mean": 1.4876302083333333,
+      "elapsed_s": 15992.446434259415,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 188,
+      "avg_loss": -14.416666666666666,
+      "batch_size_effective": 9,
+      "batch_adv_mean_abs": 0.08018518518518511,
+      "kl_mean": 0.004982842339409722,
+      "ent_mean": 1.5768229166666667,
+      "elapsed_s": 16298.279061555862,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 192,
+      "avg_loss": 3.625,
+      "batch_size_effective": 9,
+      "batch_adv_mean_abs": 0.18462962962962962,
+      "kl_mean": 0.004435221354166667,
+      "ent_mean": 1.3255208333333333,
+      "elapsed_s": 16586.966802835464,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 196,
+      "avg_loss": -9.017857142857142,
+      "batch_size_effective": 7,
+      "batch_adv_mean_abs": 0.10380952380952384,
+      "kl_mean": 0.004355294363839286,
+      "ent_mean": 1.1685267857142858,
+      "elapsed_s": 16773.887214422226,
+      "status": "ACTUAL"
+    },
+    {
+      "episode": 200,
+      "avg_loss": -2.2828877766927085,
+      "batch_size_effective": 12,
+      "batch_adv_mean_abs": 0.11361111111111111,
+      "kl_mean": 0.003494898478190104,
+      "ent_mean": 1.1796875,
+      "elapsed_s": 17190.56160378456,
+      "status": "ACTUAL"
+    }
+  ],
+  "completed_episodes": 200
+}

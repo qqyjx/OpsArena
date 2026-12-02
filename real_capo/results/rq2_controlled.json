@@ -1,0 +1,30 @@
+{
+  "phase": "RQ2_controlled_Theorem1_validation",
+  "model": {
+    "n_services": 5,
+    "P_HIT": 0.85,
+    "P_FP": 0.2,
+    "ALPHA": 1.0,
+    "BETA": 1.5,
+    "cf_samples": 64,
+    "n_decision_states": 363
+  },
+  "PER_STATE_decomposition": {
+    "median_R2": 0.4047236323920046,
+    "mean_R2": 0.41845477174220264,
+    "frac_R2_above_0.8": 0.07162534435261708,
+    "frac_R2_above_0.9": 0.030303030303030304,
+    "c_IG_median": 0.5564739495891959,
+    "frac_c_IG_positive": 0.8484848484848485,
+    "c_rem_median": 0.053450569134175084,
+    "frac_c_rem_positive": 0.5619834710743802
+  },
+  "GLOBAL_pooled_decomposition": {
+    "R2_global": 0.23921490510795773,
+    "c_IG_global": 1.146231489513463,
+    "c_rem_global": 0.18750972871790425,
+    "note": "global-constant fit — expected LOW, reproduces rq2_v3 R²≈0; the slopes are state-dependent so pooling washes out the signal"
+  },
+  "verdict": "PER-STATE: median R²=0.405, c_IG>0 in 85%, c_rem>0 in 56%  |  GLOBAL pooled R²=0.239. ⚠️ per-state fit weaker than expected; inspect J nonlinearity / policy.",
+  "status": "ACTUAL"
+}

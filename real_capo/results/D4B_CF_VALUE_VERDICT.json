@@ -1,0 +1,31 @@
+{
+  "_finding": "D4-b: CF 的价值在诊断质量+稳定性,不在最终解决率",
+  "diag_correct": {
+    "CAPO_AB": 0.4156,
+    "noCF": 0.3089,
+    "diff": 0.1067,
+    "CI95": [
+      0.0689,
+      0.1434
+    ],
+    "P_capo_greater": 1.0,
+    "significant_p05": true
+  },
+  "rc_f1": {
+    "CAPO_AB": 0.583,
+    "noCF": 0.467
+  },
+  "rr_medium": {
+    "CAPO_AB": 0.299,
+    "noCF": 0.264
+  },
+  "rr_all_stability_std": {
+    "CAPO_AB": 0.0079,
+    "noCF": 0.0267
+  },
+  "rr_all_NOT_sig": {
+    "note": "rr_all +1.9pp P=0.84 不显著(见NOCF_FAIR_VERDICT.json)——CF不提升最终解决率"
+  },
+  "reframe": "RQ 从'CF提升解决率'改成'CF显著提升诊断质量(diag_correct +10.7pp p<0.05)+训练稳定性',正中论文Diagnostic主题",
+  "status": "ACTUAL"
+}

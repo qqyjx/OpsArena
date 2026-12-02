@@ -1,0 +1,27 @@
+{
+  "phase": "P2",
+  "smoke": true,
+  "curves": [
+    {
+      "episode": 4,
+      "avg_loss": -9.583333333333334,
+      "batch_size_effective": 12,
+      "batch_adv_mean_abs": 0.1704803463292768,
+      "kl_mean": 0.0005280176798502604,
+      "ent_mean": 1.3352864583333333,
+      "elapsed_s": 1643.5880253314972,
+      "status": "PRESET"
+    },
+    {
+      "episode": 8,
+      "avg_loss": 15.997159090909092,
+      "batch_size_effective": 11,
+      "batch_adv_mean_abs": 0.14722902041117883,
+      "kl_mean": 0.0004318844188343395,
+      "ent_mean": 1.3224431818181819,
+      "elapsed_s": 2118.2683153152466,
+      "status": "PRESET"
+    }
+  ],
+  "completed_episodes": 10
+}

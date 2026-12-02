@@ -1,0 +1,5 @@
+# CPU only: simulator, scenario generator, oracle, evaluation smoke test, unit tests.
+numpy>=1.21.0
+scipy>=1.7.0
+pyyaml>=6.0
+pytest>=7.0
