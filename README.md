@@ -1,6 +1,6 @@
 # OpsArena and CAPO
 
-This repository holds the code of the paper "From Trial-and-Error to Experiment Design: Optimal Diagnostic Strategies for LLM Agents via Counterfactual Reinforcement Learning".
+This repository holds the code of the paper "From Trial-and-Error to Experiment Design: Optimal Diagnostic Strategies for LLM Agents via Counterfactual Reinforcement Learning" (AAAI 2027). The extended version, with appendices, is at https://qqyjx.github.io/papers/CAPO-AAAI2027-extended.pdf.
 
 It contains:
 
@@ -130,15 +130,27 @@ python real_capo/scripts/eval_baseline.py --baseline smoke --random-policy --num
 
 ## Which files reproduce which paper table
 
-The mapping follows the section names of `results/results.json`. Check it against the camera-ready numbering.
+Table and figure numbers are those of the AAAI 2027 paper.
 
 | Paper item | Source records | Scripts |
 |---|---|---|
-| Main results (CAPO, GRPO, baselines) | `results/results.json` (`main_table_rq1`, `significance_rq1`), `real_capo/results/eval_*_v6*.json`, `MAIN_TABLE_unified.json`, `SOTA_SIGNIFICANCE_300.json` | `eval_baseline.py`, `unified_finalizer.py`, `sig300_finalizer.py`, `build_results_json.py` |
-| Advantage decomposition (controlled MDP, graded outcome) | `rq2_controlled*.json`, `rq2_graded_sweep.json`, `rq2_correlation*.json`, `rq2_v3_*.json` | `rq2_controlled_validation*.py`, `rq2_eval*.py` |
-| Counterfactual ablation (w/o CF) | `results/results.json` (`cf_ablation_rq4`), `NOCF_FAIR_VERDICT.json`, `D4B_CF_VALUE_VERDICT.json`, `p2_full_v6_noCF*_curves.json` | `nocf_fair_finalizer.py`, configs `p2_full_v6_noCF*.yaml` |
-| Fork points M and alternatives K | `results/results.json` (`mk_sensitivity_rq4`), `MK_ABLATION_VERDICT.json`, `eval_M5_v6.json`, `eval_K5_v6.json`, `eval_capo_v6_M5.json`, `eval_capo_v6_M7.json` | configs `p2_full_v6_igshape_{M5,M7,K5}.yaml` |
-| Training recipe | `real_capo/configs/p2_full_v6_igshape.yaml`, `manifest_*.json` | `snapshot_manifest.py` |
+| Table 1: main results (CAPO, GRPO, baselines) | `results/results.json` (`main_table_rq1`, `significance_rq1`), `real_capo/results/eval_*_v6*.json`, `MAIN_TABLE_unified.json`, `SOTA_SIGNIFICANCE_300.json` | `eval_baseline.py`, `unified_finalizer.py`, `sig300_finalizer.py`, `build_results_json.py` |
+| Table 2: instance-paired re-evaluation | `results/paired_seeds_partA/` | `eval_baseline.py --log-episode-detail` |
+| Figure 3 and Table 3: advantage decomposition (controlled MDP, graded outcome) | `rq2_controlled*.json`, `rq2_graded_sweep.json`, `rq2_correlation*.json`, `rq2_v3_*.json` | `rq2_controlled_validation*.py`, `rq2_eval*.py` |
+| Table 4: matched controls without counterfactual branches | `results/matched_controls/` (see below) | configs `p2_full_v6_nocf_traj_s*.yaml`, `p2_full_v6_nocf_forkpos_s*.yaml` |
+| Table 5: fork points M and alternatives K | `results/results.json` (`mk_sensitivity_rq4`), `MK_ABLATION_VERDICT.json`, `eval_M5_v6.json`, `eval_K5_v6.json`, `eval_capo_v6_M5.json`, `eval_capo_v6_M7.json` | configs `p2_full_v6_igshape_{M5,M7,K5}.yaml` |
+| Training recipe (extended version) | `real_capo/configs/p2_full_v6_igshape.yaml`, `manifest_*.json` | `snapshot_manifest.py` |
+
+`results/matched_controls/` holds the records of Table 4. Every record is an evaluation of the final checkpoint (episode 500) on the 300 held-out ids under the old resolution criterion (reproduce with `--legacy-clock-resolution`). `rr_all` is the resolution rate and `da` the diagnosis accuracy.
+
+- `untrained_base.json`: the base model without an adapter.
+- `whole_trajectory_s{42,123,7}/`: trained on whole trajectories with the episode score as advantage.
+- `fork_positions_s{42,123,7}/`: trained at CAPO's fork positions without branches. Seed 123 never issues DIAGNOSE and is excluded by the registered gate.
+- `capo_final_s{42,123,7}.json`: CAPO at the same final checkpoint.
+
+Each control directory also has the training curve (`curves.json`) and a check that the adapter weights moved from zero (`adapter_check.json`). The adapters are not part of this repository.
+
+The camera-ready paper withdraws the earlier w/o CF arm (`cf_ablation_rq4` in `results/results.json`, `NOCF_FAIR_VERDICT.json`, `p2_full_v6_noCF*`). Its records stay in `real_capo/results/` for reference.
 
 The finalizer scripts read their inputs from `real_capo/results/unified_eval*/`. Those per-checkpoint evaluation files are produced by `eval_baseline.py`. Only the final records are shipped here.
 
@@ -162,4 +174,4 @@ The records in `results/paired_seeds_partA/` are a post-submission re-evaluation
 
 ## Licence
 
-The licence is not chosen yet. See `LICENSE.TODO`.
+MIT. See `LICENSE`. The licence covers the code and the records in this repository. The Llama-3.1-8B-Instruct weights are not included and stay under the Llama licence.
