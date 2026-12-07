@@ -169,7 +169,7 @@ Table and figure numbers are those of the AAAI 2027 paper.
 |---|---|---|
 | Table 1: main results (CAPO, GRPO, baselines) | `results/results.json` (`main_table_rq1`, `significance_rq1`), `real_capo/results/eval_*_v6*.json`, `MAIN_TABLE_unified.json`, `SOTA_SIGNIFICANCE_300.json` | `eval_baseline.py`, `unified_finalizer.py`, `sig300_finalizer.py`, `build_results_json.py` |
 | Table 2: instance-paired re-evaluation | `results/paired_seeds_partA/`, `real_capo/results/SOTA_SIGNIFICANCE_300.json` | `eval_baseline.py --log-episode-detail`, `paired_seeds_readout.py` |
-| Figure 3 and Table 3: advantage decomposition (controlled MDP, graded outcome) | `rq2_controlled*.json`, `rq2_graded_sweep.json`, `rq2_correlation*.json`, `rq2_v3_*.json` | `rq2_controlled_validation*.py`, `rq2_eval*.py` |
+| Figure 3 and Table 3: advantage decomposition (controlled MDP, graded outcome) | `rq2_controlled*.json`, `rq2_graded_sweep.json`, `rq2_correlation*.json`, `rq2_v3_*.json`, `rq2_v4_clean_s42.json` | `rq2_controlled_validation*.py`, `rq2_eval*.py` |
 | Table 4: matched controls without counterfactual branches | `results/matched_controls/` (see below) | `nocf_traj_readout.py`, `nocf_forkpos_readout.py` (training configs `p2_full_v6_nocf_traj_s*.yaml` and `p2_full_v6_nocf_forkpos_s*.yaml`) |
 | Table 5: fork points M and alternatives K | 100 ids: `results/results.json` (`mk_sensitivity_rq4`), `MK_ABLATION_VERDICT.json`, `eval_M5_v6.json`, `eval_K5_v6.json`, `eval_capo_v6_M5.json`, `eval_capo_v6_M7.json`; 300 ids: `results/ablations_300/mk_{M5,M7,K5}_s42.json`, `results/matched_controls/capo_final_s42.json` (default) | configs `p2_full_v6_igshape_{M5,M7,K5}.yaml` |
 | Appendix G: beam-search oracle | Held-out scenarios 0780–1079 from `experiments/simulator/` | `oracle_ceiling.py` |
@@ -192,6 +192,8 @@ The original CAPO training logs report 1,356, 1,387 and 1,393 samples for seeds 
 `results/ablations_300/` holds final-checkpoint evaluations on 300 scenario ids for random fork placement and for training with the KL term off. Each arm has three seeds. The directory also holds a second evaluation of the seed-42 CAPO checkpoint. The files `mk_{M5,M7,K5}_s42.json` are the seed-42 final checkpoints of Table 5 on the 300 ids; `rr_easy`, `rr_medium` and `da` give the per-difficulty values in the appendix.
 
 `results/instance_noise/` holds two evaluations each for seed-42 CAPO and GRPO. Separate processes evaluated the same 300 ids. A given id could have a different target service in the second process.
+
+`real_capo/results/rq2_v4_clean_s42.json` is the larger real-fork sample of the Experiments section: 525 forks from 200 episodes of the same adapter as `rq2_v3_full.json` (137 forks). It was produced with `python3 real_capo/scripts/rq2_eval_v3.py --adapter <p2_full_v6 adapter_ep500> --num-episodes 200 --seed 42 --output rq2_v4_clean_s42.json`.
 
 The camera-ready paper withdraws the earlier w/o CF arm (`cf_ablation_rq4` in `results/results.json`, `NOCF_FAIR_VERDICT.json`, `p2_full_v6_noCF*`). Its records stay in `real_capo/results/` for reference.
 
