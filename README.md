@@ -2,9 +2,7 @@
 
 This repository holds the code of the paper "From Trial-and-Error to Experiment Design: Optimal Diagnostic Strategies for LLM Agents via Counterfactual Reinforcement Learning" (AAAI 2027). The extended version, with appendices, is at https://qqyjx.github.io/papers/CAPO-AAAI2027-extended.pdf.
 
-The reproducibility checklist of the paper, revised for the camera-ready, is `docs/reproducibility_checklist.pdf` (source: `docs/reproducibility_checklist.tex`). It also lists what this release does not yet contain.
-
-It contains:
+This repository contains:
 
 - OpsArena: a microservice fault simulator, the scenario generator and the fault injector.
 - The agent scaffold and the baseline agents.
@@ -12,6 +10,8 @@ It contains:
 - The evaluation script, the configs of the reported runs and the per-seed result records.
 
 It contains no model weights, no LoRA adapters and no licensed data. OpsArena is fully synthetic.
+
+The reproducibility checklist of the paper, revised for the camera-ready, is `docs/reproducibility_checklist.pdf` (source: `docs/reproducibility_checklist.tex`). The checklist also lists what this release does not yet contain.
 
 ## Layout
 
