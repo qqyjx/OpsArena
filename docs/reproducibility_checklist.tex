@@ -1,0 +1,226 @@
+\makeatletter
+\@ifundefined{isChecklistMainFile}{
+  % We are compiling a standalone document
+  \newif\ifreproStandalone
+  \reproStandalonetrue
+}{
+  % We are being \input into the main paper
+  \newif\ifreproStandalone
+  \reproStandalonefalse
+}
+\makeatother
+
+\ifreproStandalone
+\documentclass[letterpaper]{article}
+\usepackage[submission]{aaai2027}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage{amsmath}
+\setlength{\pdfpagewidth}{8.5in}
+\setlength{\pdfpageheight}{11in}
+\frenchspacing
+
+\begin{document}
+\fi
+\setlength{\leftmargini}{20pt}
+\makeatletter\def\@listi{\leftmargin\leftmargini \topsep .5em \parsep .5em \itemsep .5em}
+\def\@listii{\leftmargin\leftmarginii \labelwidth\leftmarginii \advance\labelwidth-\labelsep \topsep .4em \parsep .4em \itemsep .4em}
+\def\@listiii{\leftmargin\leftmarginiii \labelwidth\leftmarginiii \advance\labelwidth-\labelsep \topsep .4em \parsep .4em \itemsep .4em}\makeatother
+
+\setcounter{secnumdepth}{0}
+\renewcommand\thesubsection{\arabic{subsection}}
+\renewcommand\labelenumi{\thesubsection.\arabic{enumi}}
+
+\newcounter{checksubsection}
+\newcounter{checkitem}[checksubsection]
+
+\newcommand{\checksubsection}[1]{%
+  \refstepcounter{checksubsection}%
+  \paragraph{\arabic{checksubsection}. #1}%
+  \setcounter{checkitem}{0}%
+}
+
+\newcommand{\checkitem}{%
+  \refstepcounter{checkitem}%
+  \item[\arabic{checksubsection}.\arabic{checkitem}.]%
+}
+\newcommand{\question}[2]{\normalcolor\checkitem #1 #2 \color{blue}}
+\newcommand{\ifyespoints}[1]{\makebox[0pt][l]{\hspace{-15pt}\normalcolor #1}}
+
+\section*{Reproducibility Checklist}
+
+\vspace{1em}
+\hrule
+\vspace{1em}
+
+\textbf{Instructions for Authors:}
+
+This document outlines key aspects for assessing reproducibility. Please provide your input by editing this \texttt{.tex} file directly.
+
+For each question (that applies), replace the ``Type your response here'' text with your answer.
+
+\vspace{1em}
+\noindent
+\textbf{Example:} If a question appears as
+%
+\begin{center}
+\noindent
+\begin{minipage}{.9\linewidth}
+\ttfamily\raggedright
+\string\question \{Proofs of all novel claims are included\} \{(yes/partial/no)\} \\
+Type your response here
+\end{minipage}
+\end{center}
+you would change it to:
+\begin{center}
+\noindent
+\begin{minipage}{.9\linewidth}
+\ttfamily\raggedright
+\string\question \{Proofs of all novel claims are included\} \{(yes/partial/no)\} \\
+yes
+\end{minipage}
+\end{center}
+%
+Please make sure to:
+\begin{itemize}\setlength{\itemsep}{.1em}
+\item Replace ONLY the ``Type your response here'' text and nothing else.
+\item Use one of the options listed for that question (e.g., \textbf{yes}, \textbf{no}, \textbf{partial}, or \textbf{NA}).
+\item \textbf{Not} modify any other part of the \texttt{\string\question} command or any other lines in this document.\\
+\end{itemize}
+
+You can \texttt{\string\input} this .tex file right before \texttt{\string\end\{document\}} of your main file or compile it as a stand-alone document. Check the instructions on your conference's website to see if you will be asked to provide this checklist with your paper or separately.
+
+\vspace{1em}
+\hrule
+\vspace{1em}
+
+% The questions start here
+% Answers revised on 2026-12-06 for the camera-ready (round 4). Section, table and
+% appendix references are to the camera-ready paper and its extended version.
+
+\checksubsection{General Paper Structure}
+\begin{itemize}
+
+\question{Includes a conceptual outline and/or pseudocode description of AI methods introduced}{(yes/partial/no/NA)}
+yes. The Method section defines the counterfactual rollouts, the outcome score, the counterfactual advantage and the training loss (Eqs.~1--5). Algorithm~1 gives the training procedure. Figures~1 and~2 give an overview.
+
+\question{Clearly delineates statements that are opinions, hypothesis, and speculation from objective facts and results}{(yes/no)}
+yes. Formal statements are labeled (Theorem~1, Corollary~1, Proposition~1), and their assumptions come before them. The paper states that Proposition~1 is untested, that the gain over GRPO is not established across training seeds ($p{=}0.15$), and that the contribution of the counterfactual branches is not isolated.
+
+\question{Provides well-marked pedagogical references for less-familiar readers to gain background necessary to replicate the paper}{(yes/no)}
+yes. The paper cites Bayesian experimental design (Lindley 1956; Chaloner and Verdinelli 1995), sequential hypothesis testing (Chernoff 1959; Naghshvar and Javidi 2013) and the original papers of the baselines (ReAct, GRPO, RLOO, iStar, Agent-R1).
+
+\end{itemize}
+\checksubsection{Theoretical Contributions}
+\begin{itemize}
+
+\question{Does this paper make theoretical contributions?}{(yes/no)}
+yes
+
+	\ifyespoints{\vspace{1.2em}If yes, please address the following points:}
+        \begin{itemize}
+
+	\question{All assumptions and restrictions are stated clearly and formally}{(yes/partial/no)}
+yes. The finite root-cause space and the assumption on the conditional mean branch score (fork fixed before outcomes are sampled, common continuation policy, $G$ twice differentiable with $G'>0$ and $|G''|\le L$) come before Theorem~1. Corollary~1 and Proposition~1 state their own conditions. The paper also states that the theorem does not cover the forks that training selects after the main trajectory.
+
+	\question{All novel claims are stated formally (e.g., in theorem statements)}{(yes/partial/no)}
+yes. Theorem~1 (approximate advantage decomposition), Corollary~1 (within-state ordering) and Proposition~1 (statewise transfer of information-gain regret).
+
+	\question{Proofs of all novel claims are included}{(yes/partial/no)}
+yes. Appendix~A of the extended version gives the proofs and an example with nonzero bias.
+
+	\question{Proof sketches or intuitions are given for complex and/or novel results}{(yes/partial/no)}
+partial. The Method section explains each term of the decomposition and the limits of Theorem~1. The full arguments are only in Appendix~A of the extended version.
+
+	\question{Appropriate citations to theoretical tools used are given}{(yes/partial/no)}
+yes. The proofs use only Taylor's theorem and elementary inequalities. The experimental-design view that motivates the analysis cites Lindley (1956) and Chernoff (1959).
+
+	\question{All theoretical claims are demonstrated empirically to hold}{(yes/partial/no/NA)}
+partial. Theorem~1 is checked descriptively. In a controlled diagnostic MDP, per-state fits give $c_{\text{IG}}>0$ in 85\% of states (88.5--97.3\% for graded outcomes, Table~3). On 137 real forks, a pooled fit leaves 98.4\% of the advantage variance unexplained ($R^2{=}0.016$), and in a larger sample \texttt{RESTART} has a higher mean advantage than \texttt{DIAGNOSE}. Proposition~1 is untested.
+
+	\question{All experimental code used to eliminate or disprove claims is included}{(yes/no/NA)}
+yes. The public release contains the scripts and records of the controlled-MDP and graded-outcome checks and of the real-fork analysis.
+
+	\end{itemize}
+\end{itemize}
+
+\checksubsection{Dataset Usage}
+\begin{itemize}
+
+\question{Does this paper rely on one or more datasets?}{(yes/no)}
+yes. The paper introduces \textsc{OpsArena}, a synthetic benchmark of 15 microservice architectures and 1{,}080 fault scenarios with checkpoint support. No external or production data are used.
+
+\ifyespoints{If yes, please address the following points:}
+\begin{itemize}
+
+	\question{A motivation is given for why the experiments are conducted on the selected datasets}{(yes/partial/no/NA)}
+yes. Counterfactual branches need a simulator whose full state can be saved and restored, with a latent root cause behind the observations. The Method section describes how \textsc{OpsArena} provides this.
+
+	\question{All novel datasets introduced in this paper are included in a data appendix}{(yes/partial/no/NA)}
+yes. Appendix~D of the extended version is the data card: architectures, fault types, difficulty levels, splits and synthetic provenance. The scenario generator is in the public release.
+
+	\question{All novel datasets introduced in this paper will be made publicly available upon publication of the paper with a license that allows free usage for research purposes}{(yes/partial/no/NA)}
+yes. \textsc{OpsArena} is public at \url{https://github.com/qqyjx/OpsArena} under the MIT license. It contains no production telemetry and no personal data.
+
+	\question{All datasets drawn from the existing literature (potentially including authors' own previously published work) are accompanied by appropriate citations}{(yes/no/NA)}
+NA
+
+	\question{All datasets drawn from the existing literature (potentially including authors' own previously published work) are publicly available}{(yes/partial/no/NA)}
+NA
+
+	\question{All datasets that are not publicly available are described in detail, with explanation why publicly available alternatives are not scientifically satisficing}{(yes/partial/no/NA)}
+NA
+
+\end{itemize}
+\end{itemize}
+
+\checksubsection{Computational Experiments}
+\begin{itemize}
+
+\question{Does this paper include computational experiments?}{(yes/no)}
+yes
+
+\ifyespoints{If yes, please address the following points:}
+\begin{itemize}
+
+	\question{This paper states the number and range of values tried per (hyper-) parameter during development of the paper, along with the criterion used for selecting the final parameter setting}{(yes/partial/no/NA)}
+partial. Table~5 varies the fork points $M\in\{3,5,7\}$ and the alternatives $K\in\{3,5\}$ with one seed. The paper does not state a criterion for the default $M{=}K{=}3$. The main CAPO and GRPO runs select each seed's checkpoint by resolution rate on ids 980--1079. The paper reports no search over the other settings in Appendix~B.
+
+	\question{Any code required for pre-processing data is included in the appendix}{(yes/partial/no)}
+no. There is no data pre-processing. The scenario generator is in the public release, not in an appendix.
+
+	\question{All source code required for conducting and analyzing the experiments is included in a code appendix}{(yes/partial/no)}
+no. The code is in the public release, not in an appendix.
+
+	\question{All source code required for conducting and analyzing the experiments will be made publicly available upon publication of the paper with a license that allows free usage for research purposes}{(yes/partial/no)}
+partial. The public release (MIT license) contains the simulator, the scenario generator, the agents, the CAPO and baseline training code, the evaluation code, the configurations and the result records. The beam-search oracle of Appendix~G and the analysis script of the paired re-evaluation (Table~2) are not yet in the release.
+
+	\question{All source code implementing new methods have comments detailing the implementation, with references to the paper where each step comes from}{(yes/partial/no)}
+partial. The core modules (checkpointed simulator, fork selection, counterfactual rollouts, advantage and loss) carry comments, but not every step refers to an equation of the paper.
+
+	\question{If an algorithm depends on randomness, then the method used for setting seeds is described in a way sufficient to allow replication of results}{(yes/partial/no/NA)}
+partial. Training uses seeds 42, 123 and 7. In the original records the simulator drew each scenario instance with a per-process salted hash, so those instances cannot be regenerated. A second evaluation in a separate process changed the resolved status for 27.7\% (CAPO) and 20.0\% (GRPO) of the ids. The released generator derives each instance from the scenario id only, and Table~2 compares the six checkpoints on identical instances.
+
+	\question{This paper specifies the computing infrastructure used for running experiments (hardware and software), including GPU/CPU models; amount of memory; operating system; names and versions of relevant software libraries and frameworks}{(yes/partial/no)}
+partial. Appendix~B gives the GPUs (A800 80\,GB PCIe for training and the original evaluations, A100 80\,GB for the paired re-evaluation and the matched controls) and the software (Python 3.11, PyTorch 2.4.1 with CUDA 12.1, Transformers 5.5.4, PEFT 0.19.1, NumPy 1.26.4). The CPU, host memory and operating system are not stated.
+
+	\question{This paper formally describes evaluation metrics used and explains the motivation for choosing these metrics}{(yes/partial/no)}
+yes. The Experimental Setup defines resolution rate, MTTR, Steps, diagnostic accuracy and RC-F1. Appendix~C gives the outcome score and the resolution criteria. The resolution criterion requires a correct diagnosis, and the released criterion also requires that the fault is cleared.
+
+	\question{This paper states the number of algorithm runs used to compute each reported result}{(yes/no)}
+yes. CAPO and GRPO: three seeds on 300 held-out ids, and one paired re-evaluation of the six checkpoints. Other baselines: one evaluation each, except where a caption states otherwise. The $M$/$K$ ablation: one seed. Each table caption states its runs.
+
+	\question{Analysis of experiments goes beyond single-dimensional summaries of performance (e.g., average; median) to include measures of variation, confidence, or other distributional information}{(yes/no)}
+yes. The tables give mean $\pm$ std over seeds and per-seed values. Appendix~F gives results per difficulty and failure modes. Differences carry bootstrap 95\% confidence intervals.
+
+	\question{The significance of any improvement or decrease in performance is judged using appropriate statistical tests (e.g., Wilcoxon signed-rank)}{(yes/partial/no)}
+yes. The registered primary analysis is a two-stage paired bootstrap over seeds and scenarios (10{,}000 resamples), with a one-sided seed permutation test ($p{=}0.15$). The paper reports that the gain over GRPO is significant across scenarios but not across seeds, and that the DA difference is not significant.
+
+	\question{This paper lists all final (hyper-)parameters used for each model/algorithm in the paper's experiments}{(yes/partial/no/NA)}
+partial. Table~6 in Appendix~B lists the settings of CAPO and the baselines, and the release contains the configurations of the main CAPO and GRPO runs. The retained records do not establish the exact settings of the earlier RLOO, iStar, Agent-R1 and SFT-Synthetic adapters (Appendix~B).
+
+\end{itemize}
+\end{itemize}
+\ifreproStandalone
+\end{document}
+\fi
