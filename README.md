@@ -116,6 +116,17 @@ python3 real_capo/scripts/paired_seeds_readout.py
 
 Use `--out-dir DIR` to save the JSON and Markdown read-outs.
 
+## Table 4 and Appendix read-outs
+
+Run these commands from the repository root. Each script reads the released records and writes JSON and Markdown to the output directory.
+
+```bash
+python3 real_capo/scripts/nocf_traj_readout.py --out-dir readouts
+python3 real_capo/scripts/nocf_forkpos_readout.py --out-dir readouts
+python3 real_capo/scripts/ablation_bootstrap.py --out-dir readouts
+python3 real_capo/scripts/instance_noise_check.py --out-dir readouts
+```
+
 ## Train
 
 GPU needed. Edit `model_path` in the configs first. Outputs go to `runs/`.
@@ -159,9 +170,12 @@ Table and figure numbers are those of the AAAI 2027 paper.
 | Table 1: main results (CAPO, GRPO, baselines) | `results/results.json` (`main_table_rq1`, `significance_rq1`), `real_capo/results/eval_*_v6*.json`, `MAIN_TABLE_unified.json`, `SOTA_SIGNIFICANCE_300.json` | `eval_baseline.py`, `unified_finalizer.py`, `sig300_finalizer.py`, `build_results_json.py` |
 | Table 2: instance-paired re-evaluation | `results/paired_seeds_partA/`, `real_capo/results/SOTA_SIGNIFICANCE_300.json` | `eval_baseline.py --log-episode-detail`, `paired_seeds_readout.py` |
 | Figure 3 and Table 3: advantage decomposition (controlled MDP, graded outcome) | `rq2_controlled*.json`, `rq2_graded_sweep.json`, `rq2_correlation*.json`, `rq2_v3_*.json` | `rq2_controlled_validation*.py`, `rq2_eval*.py` |
-| Table 4: matched controls without counterfactual branches | `results/matched_controls/` (see below) | configs `p2_full_v6_nocf_traj_s*.yaml`, `p2_full_v6_nocf_forkpos_s*.yaml` |
+| Table 4: matched controls without counterfactual branches | `results/matched_controls/` (see below) | `nocf_traj_readout.py`, `nocf_forkpos_readout.py` (training configs `p2_full_v6_nocf_traj_s*.yaml` and `p2_full_v6_nocf_forkpos_s*.yaml`) |
 | Table 5: fork points M and alternatives K | `results/results.json` (`mk_sensitivity_rq4`), `MK_ABLATION_VERDICT.json`, `eval_M5_v6.json`, `eval_K5_v6.json`, `eval_capo_v6_M5.json`, `eval_capo_v6_M7.json` | configs `p2_full_v6_igshape_{M5,M7,K5}.yaml` |
 | Appendix G: beam-search oracle | Held-out scenarios 0780–1079 from `experiments/simulator/` | `oracle_ceiling.py` |
+| Appendix, KL term | `results/matched_controls/`, `results/ablations_300/` | `ablation_bootstrap.py` |
+| Appendix, Fork placement | `results/matched_controls/`, `results/ablations_300/` | `ablation_bootstrap.py` |
+| Appendix, Instance noise in the original records | `results/instance_noise/` | `instance_noise_check.py` |
 | Training recipe (extended version) | `real_capo/configs/p2_full_v6_igshape.yaml`, `manifest_*.json` | `snapshot_manifest.py` |
 
 `results/matched_controls/` holds the records of Table 4. Every record is an evaluation of the final checkpoint (episode 500) on the 300 held-out ids under the old resolution criterion (reproduce with `--legacy-clock-resolution`). `rr_all` is the resolution rate and `da` the diagnosis accuracy.
@@ -172,6 +186,12 @@ Table and figure numbers are those of the AAAI 2027 paper.
 - `capo_final_s{42,123,7}.json`: CAPO at the same final checkpoint.
 
 Each control directory also has the training curve (`curves.json`) and a check that the adapter weights moved from zero (`adapter_check.json`). The adapters are not part of this repository.
+
+The original CAPO training logs report 1,356, 1,387 and 1,393 samples for seeds 42, 123 and 7. Each seed had 125 updates, or 10.85, 11.10 and 11.14 samples per update. Those logs are outside the release.
+
+`results/ablations_300/` holds final-checkpoint evaluations on 300 scenario ids for random fork placement and for training with the KL term off. Each arm has three seeds. The directory also holds a second evaluation of the seed-42 CAPO checkpoint.
+
+`results/instance_noise/` holds two evaluations each for seed-42 CAPO and GRPO. Separate processes evaluated the same 300 ids. A given id could have a different target service in the second process.
 
 The camera-ready paper withdraws the earlier w/o CF arm (`cf_ablation_rq4` in `results/results.json`, `NOCF_FAIR_VERDICT.json`, `p2_full_v6_noCF*`). Its records stay in `real_capo/results/` for reference.
 
