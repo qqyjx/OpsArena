@@ -78,7 +78,7 @@ The records submitted with the paper used a criterion without point 2. An episod
 
 No action in the action set clears a Hard fault (a persistent cascade). Under the corrected criterion no policy resolves a Hard scenario, and the oracle resolves 0 of 72.
 
-## Run the oracle
+## Run the scripted oracle
 
 The oracle is a scripted policy that reads the true fault targets. It issues one DIAGNOSE on the first target, then RESTART on every target.
 
@@ -95,6 +95,26 @@ python real_capo/scripts/oracle_policy.py --burn-clock --legacy-clock-resolution
 ```
 
 This gives Hard 72/72 with the old criterion. With the default criterion the same actions give Hard 0/72.
+
+## Run the beam-search oracle
+
+The Appendix G oracle searches up to 20 actions with a beam width of 8. On the 300 held-out scenarios, 300 satisfy the original criterion (`literal`). Requiring an empty fault injector (`clearing`) gives 84/84 Easy, 144/144 Medium and 0/72 Hard.
+
+```bash
+python3 real_capo/scripts/oracle_ceiling.py --jobs 8
+```
+
+Add `--output oracle_ceiling.json` to save the action plans and counts.
+
+## Table 2 read-out
+
+Run this command to compare the original unpaired results with the six checkpoints evaluated on the same 300 instances. It prints the instance checks, resolution rates, confidence intervals and seed comparisons.
+
+```bash
+python3 real_capo/scripts/paired_seeds_readout.py
+```
+
+Use `--out-dir DIR` to save the JSON and Markdown read-outs.
 
 ## Train
 
@@ -137,10 +157,11 @@ Table and figure numbers are those of the AAAI 2027 paper.
 | Paper item | Source records | Scripts |
 |---|---|---|
 | Table 1: main results (CAPO, GRPO, baselines) | `results/results.json` (`main_table_rq1`, `significance_rq1`), `real_capo/results/eval_*_v6*.json`, `MAIN_TABLE_unified.json`, `SOTA_SIGNIFICANCE_300.json` | `eval_baseline.py`, `unified_finalizer.py`, `sig300_finalizer.py`, `build_results_json.py` |
-| Table 2: instance-paired re-evaluation | `results/paired_seeds_partA/` | `eval_baseline.py --log-episode-detail` |
+| Table 2: instance-paired re-evaluation | `results/paired_seeds_partA/`, `real_capo/results/SOTA_SIGNIFICANCE_300.json` | `eval_baseline.py --log-episode-detail`, `paired_seeds_readout.py` |
 | Figure 3 and Table 3: advantage decomposition (controlled MDP, graded outcome) | `rq2_controlled*.json`, `rq2_graded_sweep.json`, `rq2_correlation*.json`, `rq2_v3_*.json` | `rq2_controlled_validation*.py`, `rq2_eval*.py` |
 | Table 4: matched controls without counterfactual branches | `results/matched_controls/` (see below) | configs `p2_full_v6_nocf_traj_s*.yaml`, `p2_full_v6_nocf_forkpos_s*.yaml` |
 | Table 5: fork points M and alternatives K | `results/results.json` (`mk_sensitivity_rq4`), `MK_ABLATION_VERDICT.json`, `eval_M5_v6.json`, `eval_K5_v6.json`, `eval_capo_v6_M5.json`, `eval_capo_v6_M7.json` | configs `p2_full_v6_igshape_{M5,M7,K5}.yaml` |
+| Appendix G: beam-search oracle | Held-out scenarios 0780–1079 from `experiments/simulator/` | `oracle_ceiling.py` |
 | Training recipe (extended version) | `real_capo/configs/p2_full_v6_igshape.yaml`, `manifest_*.json` | `snapshot_manifest.py` |
 
 `results/matched_controls/` holds the records of Table 4. Every record is an evaluation of the final checkpoint (episode 500) on the 300 held-out ids under the old resolution criterion (reproduce with `--legacy-clock-resolution`). `rr_all` is the resolution rate and `da` the diagnosis accuracy.
