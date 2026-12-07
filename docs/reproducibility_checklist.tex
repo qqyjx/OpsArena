@@ -193,7 +193,7 @@ no. There is no data pre-processing. The scenario generator is in the public rel
 no. The code is in the public release, not in an appendix.
 
 	\question{All source code required for conducting and analyzing the experiments will be made publicly available upon publication of the paper with a license that allows free usage for research purposes}{(yes/partial/no)}
-partial. The public release (MIT license) contains the simulator, the scenario generator, the agents, the CAPO and baseline training code, the evaluation code, the configurations and the result records. The beam-search oracle of Appendix~G and the analysis script of the paired re-evaluation (Table~2) are not yet in the release.
+partial. The public release (MIT license) contains the simulator, the scenario generator, the agents, the CAPO and baseline training code, the evaluation code, the configurations and the result records. It also contains the beam-search oracle of Appendix~G and the read-out of the paired re-evaluation (Table~2). Several analyses added after review are not yet in the release with their scripts: the registered differences of the matched controls (Table~4), the three-seed fork-placement comparison and the instance-noise check (Appendices~F and~G).
 
 	\question{All source code implementing new methods have comments detailing the implementation, with references to the paper where each step comes from}{(yes/partial/no)}
 partial. The core modules (checkpointed simulator, fork selection, counterfactual rollouts, advantage and loss) carry comments, but not every step refers to an equation of the paper.
