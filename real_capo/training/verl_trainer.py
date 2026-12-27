@@ -17,7 +17,6 @@ Why this abstraction:
 from __future__ import annotations
 
 from dataclasses import dataclass
-from pathlib import Path
 from typing import Any, Dict, List, Optional
 
 import numpy as np
@@ -27,8 +26,6 @@ from real_capo.core.capo_algorithm import (
     ForkSample,
     counterfactual_advantage,
     normalize_batch_advantages,
-    outcome_score,
-    select_fork_points,
 )
 
 

@@ -61,10 +61,6 @@ class Trajectory:
     # from the simulator at reset). Used by Method A's diagnose-gate.
     true_rootcause_services: set = field(default_factory=set)
 
-    @property
-    def score(self) -> float:
-        return 0.0  # filled by caller using CapoConfig
-
 
 @dataclass
 class EpisodeResult:

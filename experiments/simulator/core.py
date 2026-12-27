@@ -11,9 +11,7 @@ Implements the time-stepped simulation loop with:
 from dataclasses import dataclass, field
 from typing import Dict, List, Any, Optional, Tuple
 import random
-import uuid
 import numpy as np
-from enum import Enum
 
 from .services import Service, ServiceState, ServiceMetrics, create_service, ServiceType
 from .architecture import Architecture, ArchitectureTemplate, ArchitectureTemplateLibrary
@@ -446,26 +444,6 @@ class Simulator:
             context=context or {}
         )
         self.logs.append(log)
-
-    def _add_trace(
-        self,
-        service_id: str,
-        operation: str,
-        duration: float,
-        status: str = "OK"
-    ):
-        """Add a trace span"""
-        trace = TraceSpan(
-            trace_id=str(uuid.uuid4())[:8],
-            span_id=str(uuid.uuid4())[:8],
-            parent_span_id=None,
-            service_id=service_id,
-            operation=operation,
-            start_time=self.current_time - duration,
-            end_time=self.current_time,
-            status=status
-        )
-        self.traces.append(trace)
 
 
 class OpsArenaEnvironment:
