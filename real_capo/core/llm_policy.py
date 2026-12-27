@@ -231,18 +231,3 @@ def make_hf_generate(model, tokenizer, device: str = "cuda:0") -> GenerateCall:
         return {"text": text, "logprob": completion_lp, "token_logprobs": token_logprobs}
 
     return GenerateCall(fn=_gen)
-
-
-def make_vllm_generate(rollout: "Any") -> GenerateCall:
-    """Wrap a `real_capo.training.vllm_rollout.VllmRollout` into GenerateCall."""
-    def _gen(prompt: str, *, max_tokens: int, temperature: float, seed: int) -> Dict[str, Any]:
-        from real_capo.training.vllm_rollout import SamplePrompt
-
-        outs = rollout.sample(
-            [SamplePrompt(prompt=prompt, sampling_seed=seed)],
-            temperature=temperature,
-            max_tokens=max_tokens,
-        )
-        return {"text": outs[0], "logprob": None, "token_logprobs": None}
-
-    return GenerateCall(fn=_gen)

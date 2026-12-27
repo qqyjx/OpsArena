@@ -211,25 +211,6 @@ class Observation:
                 anomalous.append(service_id)
         return anomalous
 
-    def get_dependency_chain(self, service_id: str, config: Dict[str, Any]) -> List[str]:
-        """Get downstream dependency chain for a service"""
-        chain = []
-        visited = set()
-
-        def dfs(svc_id: str):
-            if svc_id in visited:
-                return
-            visited.add(svc_id)
-            chain.append(svc_id)
-
-            svc_config = config.get(svc_id, {})
-            deps = svc_config.get("dependencies", [])
-            for dep in deps:
-                dfs(dep)
-
-        dfs(service_id)
-        return chain
-
 
 class ObservationEncoder:
     """
@@ -237,18 +218,7 @@ class ObservationEncoder:
     Implements hierarchical summarization with anomaly highlighting.
     """
 
-    def __init__(
-        self,
-        max_context_tokens: int = 4096,
-        anomaly_thresholds: Optional[Dict[str, float]] = None
-    ):
-        self.max_context_tokens = max_context_tokens
-        self.anomaly_thresholds = anomaly_thresholds or {
-            "latency_p99": 500.0,
-            "error_rate": 0.01,
-            "cpu_util": 0.85,
-            "mem_util": 0.90
-        }
+    def __init__(self):
         self.observation_history: List[Observation] = []
         self.window_size = 5  # Keep last 5 observations
 

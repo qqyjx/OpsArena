@@ -107,15 +107,6 @@ def select_fork_points(
 
 
 @dataclass
-class BranchResult:
-    """Outcome of one counterfactual branch after a fork."""
-    resolved: bool
-    resolve_step: int
-    collateral: float
-    branch_score: float = 0.0
-
-
-@dataclass
 class ForkSample:
     """A (decision point, main action, K counterfactual branches) triple."""
     t_star: int

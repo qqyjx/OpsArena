@@ -25,7 +25,6 @@ from real_capo.core.llm_policy import LLMPolicy, GenerateCall
 from real_capo.core.simulator_wrapper import CheckpointableEnv
 from agents.base import AgentConfig
 from simulator.actions import ActionType
-from simulator.faults import FaultDifficulty
 from simulator.core import SimulatorConfig as _SC
 
 

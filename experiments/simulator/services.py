@@ -16,7 +16,6 @@ from dataclasses import dataclass, field
 from enum import Enum
 from typing import Dict, List, Optional, Any, Set
 import random
-import numpy as np
 from abc import ABC, abstractmethod
 
 

@@ -108,31 +108,3 @@ class VllmRollout:
             **kwargs,
         )
         return [o.outputs[0].text for o in outs]
-
-    def compute_log_probs(self, prompt: str, completion: str) -> float:
-        """Teacher-forced log-likelihood of a completion given prompt.
-
-        Needed for CAPO loss (Eq. 5) when we later compute log π(a | o).
-        For LoRA training we instead use the verl workers' own log-prob
-        path; this method exists mainly for evaluation and ablation.
-        """
-        if self._llm is None:
-            raise RuntimeError("Call load() before compute_log_probs()")
-        from vllm import SamplingParams
-
-        full = prompt + completion
-        params = SamplingParams(
-            max_tokens=1,
-            prompt_logprobs=1,
-            temperature=0.0,
-        )
-        out = self._llm.generate([full], [params])[0]
-        lps = out.prompt_logprobs or []
-        # Sum log-probs over completion tokens (tokenizer-dependent slicing
-        # is handled upstream; this is a loose approximation).
-        total = 0.0
-        for step in lps[-len(completion) :]:
-            if step is None:
-                continue
-            total += max((lp.logprob for lp in step.values()), default=0.0)
-        return total

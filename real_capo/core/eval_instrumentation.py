@@ -25,12 +25,6 @@ _REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(_REPO / "experiments"))
 
 
-def stable_hash(s: Any) -> int:
-    """The hash the scenario generator uses: sha256(repr(s))[:8], big-endian, unsigned."""
-    from simulator.faults import stable_hash as _h
-    return _h(s)
-
-
 def faults_module():
     """The module object whose FaultScenarioGenerator the simulator uses."""
     from simulator.faults import FaultScenarioGenerator

@@ -84,7 +84,6 @@ def main() -> int:
     from real_capo.core.simulator_wrapper import CheckpointableEnv
     from agents.base import AgentConfig
     from simulator.actions import ActionType
-    from simulator.faults import FaultDifficulty
 
     torch = None
     if args.random_policy:
